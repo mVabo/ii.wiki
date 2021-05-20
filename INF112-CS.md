@@ -54,3 +54,9 @@ Staging area er der git får oversikt over alle endringene som er gjort og som s
 
 ### Fordeler med Versjonskontroll
 Versjonskontroll gjør at du sporer endringene du har gjort. Du får oversikt over hvilke endringer som er gjort, når, og av hvem. Du får backup hvis du har arbeidet på ulike enheter, du er garantert at det er samme versjon av koden så lenge alle har samme commit. Lettere å dele kode. Lettere å eksperimentere fordi du kan kaste endringene og gå tilbake til “forrige savegave” (forrige punkt der du vet at koden virker). Reduserer risiko ved å gjøre endringer og øker tryggheten når man utvikler (gitt ryddig commit-historikk og regelmessige commits).
+
+## Etikk
+
+## Møter
+
+## Refaktorering
