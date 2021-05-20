@@ -6,6 +6,6 @@
 
 eval (IntConst i) = I  
 eval (Add a b) = eval a + eval b  
-eval (Sub a b) = eval a - eval b  `
+eval (Sub a b) = eval a - eval b`
 
 ##
