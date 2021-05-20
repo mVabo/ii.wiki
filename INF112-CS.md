@@ -5,9 +5,9 @@ Format: `Som <rolle> ønsker jeg <funksjonalitet> slik at <behov oppfylles>`
 Format: `Gitt at <betingelser> så skal <forventet resultat>`
 
 ## Ordbok
-MVP - Minimum Viable Product.
-Kråkesølv - Oppgave med tilsynelatende verdi, som egentlig ikke er viktig.
-Isfjell - Oppgave som er for stor og tar for lang tid.
+* MVP - Minimum Viable Product.
+* Kråkesølv - Oppgave med tilsynelatende verdi, som egentlig ikke er viktig.
+* Isfjell - Oppgave som er for stor og tar for lang tid.
 
 ## Metoder og Prinsipp
 ### TDD (Test Drevet Utvikling)
