@@ -65,23 +65,6 @@ Open-Closed Principle handler om at koden skal være åpen for utvidelser og ste
 
 Praktisk sett bruker man Interfaces i open-closed principle for å forhindre modifikasjon av eksisterende kode selv om man legger til ny funksjonalitet.
 
-## Personvern
-### Personvernforordningen
-Personvernforordningen er et lovverk som skal regulere hvordan personopplysninger behandles, og privatpersoners rettigheter til egne personopplysninger i møte med alle som ønsker å bruke deres data.
-
-Hensikten med Personvernforordningen er å sikre at personer skal ha kontroll på sine egne data, hva som finnes (samle inn) og hva informasjonen brukes til. Bedrifter skal ikke kunne selge videre personopplysninger uten at personen får vite og samtykker til det. Bedrifter skal tvinges til å opptre redelig og rettferdig, eksempelvis rundt samtykke. Det skal være like lett å trekke tilbake samtykke som at det er gitt, og det er krav til at personen skal vite at samtykke er gitt.
-
-### GDPR
-GDRP Regulerer:
-* Hva data kan brukes til (uten å hente inn samtykke)
-* At data ikke kan brukes til noe annet enn originalt formål
-* At data skal kunne slettes eller korrigeres
-* Data skal kunne utleveres på et fornuftig format
-* Samtykke skal kunne tas tilbake (like lett som det ble gitt)
-* Samtykke skal bekreftes (personen skal vite at samtykke er gitt)
-* Data skal ikke lagres lenger enn nødvendig, lagres og behandles sikkert
-* Personvern skal være standardinnstillingen (opt-in heller enn opt-out)
-
 ## Versjonskontroll
 ### Working directory
 Working Directory er arbeidsområdet ditt lokalt på en disk der du har sjekket ut en gitt commit fra et repository. 
@@ -92,7 +75,29 @@ Staging area er der git får oversikt over alle endringene som er gjort og som s
 ### Fordeler med Versjonskontroll
 Versjonskontroll gjør at du sporer endringene du har gjort. Du får oversikt over hvilke endringer som er gjort, når, og av hvem. Du får backup hvis du har arbeidet på ulike enheter, du er garantert at det er samme versjon av koden så lenge alle har samme commit. Lettere å dele kode. Lettere å eksperimentere fordi du kan kaste endringene og gå tilbake til “forrige savegave” (forrige punkt der du vet at koden virker). Reduserer risiko ved å gjøre endringer og øker tryggheten når man utvikler (gitt ryddig commit-historikk og regelmessige commits).
 
-## Etikk
+## Etikk og personvern
+### Personvernforordningen
+Personvernforordningen er et lovverk som skal regulere hvordan personopplysninger behandles, og privatpersoners rettigheter til egne personopplysninger i møte med alle som ønsker å bruke deres data.
+
+Hensikten med Personvernforordningen er å sikre at personer skal ha kontroll på sine egne data, hva som finnes (samle inn) og hva informasjonen brukes til. Bedrifter skal ikke kunne selge videre personopplysninger uten at personen får vite og samtykker til det. Bedrifter skal tvinges til å opptre redelig og rettferdig, eksempelvis rundt samtykke. Det skal være like lett å trekke tilbake samtykke som at det er gitt, og det er krav til at personen skal vite at samtykke er gitt.
+
+### GDPR
+- Lovverket som regulerer personopplysninger i EU heter personvernforordningen
+- General Data Protection Regulation
+- EU/Europa ligger nok først i løypen her, andre steder er dette ikke kommet
+  like langt
+- California har nylig vedtatt en tilsvarende lovverk, California Consumer
+  Privacy Act (CCPA)
+
+GDRP Regulerer:
+* Hva data kan brukes til (uten å hente inn samtykke)
+* At data ikke kan brukes til noe annet enn originalt formål
+* At data skal kunne slettes eller korrigeres
+* Data skal kunne utleveres på et fornuftig format
+* Samtykke skal kunne tas tilbake (like lett som det ble gitt)
+* Samtykke skal bekreftes (personen skal vite at samtykke er gitt)
+* Data skal ikke lagres lenger enn nødvendig, lagres og behandles sikkert
+* Personvern skal være standardinnstillingen (opt-in heller enn opt-out)
 
 ## Møter
 
