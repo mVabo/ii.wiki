@@ -97,3 +97,40 @@ Versjonskontroll gjør at du sporer endringene du har gjort. Du får oversikt ov
 ## Møter
 
 ## Refaktorering
+
+## Designmønstre
+### Stinkende/dårlig kode og SOLID:
+Kode begynner å lukte ganske fort, sannsyneligvis etter 2-3 linjer. Prinsipper som gjør at kode stinker:
+- Rigid (rigidity): Omfattende å endre koden
+- Skjør (fragility): Uventede konsekvenser ved endringer av koden
+- Immobil (immobility): Vanskelig å dele opp koden i mindre deler
+- Viskøs(viscosity): Koden motsetter seg endring, det er krevende å følge
+  designprinsipper
+
+Dette kan fikses ved å følge prinsippet SOLID, enseste som er pensum er S som står for Single Responsibility Principle:
+
+- Single Responsibility Principle: hver bit av koden har kun et ansvarsområde (dette gjelder på alt fra funksjons- til klasse, til pakkenivå). Skill abstraksjonsnivå og ulike ansvarsområder.
+
+Vanskelig kode:
+- Overkomplisert kode er like ille som rotete eller uleselig kode
+- Unødig kompleksitet: designvalg som ikke gir noen reell fordel
+- Unødig repetisjon: copy/paste, særlig hvis ikke *alt* er likt
+- Ugjennomsiktig kode: det er vanskelig å forstå hva koden gjør, språket er for generelt, generaliseringen er tatt for langt (opacity)
+
+Det har over tid utviklet seg løsninger på gjentakende og velkjente problemstillinger i form av designmønstre.
+### Tre hovedtyper i designmønstre:
+1. Opprettelsesmønstre (Creational design patterns)
+
+Creational er designmønstre som omhandler hvordan vi oppretter eller
+instansierer objekter. Den håndterer kontroll på hvor mange instanser det finnes av en klasse, hvordan skjule implementasjonsdetaljer for andre deler av koden (generalisering) og det å gjøre det enklere å jobbe med objekter med mange parametre.
+
+2. Oppførselsmønstre (Behavioural design patterns)
+
+Oppførselsmønstre omhandler hvordan vi håndterer oppførsel og kommunikasjon på et strukturelt nivå. Strukturere kode slik at oppførsel blir gjenbrukbart, eller skjermer resten av koden for detaljer i oppførsel. Handler ofte om hvordan objekter kommuniserer med hverandre.
+
+3. Strukturelle mønstre (Structural design patterns)
+
+I strukturelle mønstre er klasse- og objektkomposisjon er viktig, bruk av interface osv. Det handler også om kommunikasjon, men da i form av egenskaper og ikke oppførsel. Kan f.eks. være bruk av ulike eksterne API-er som skal oppføre seg som ett for resten av koden. skjerming av deler av koden (lage flaskehalser som alle må gjennom for å ha kontroll).
+
+For mer informasjon om spesifikke prinsipper se linken:
+https://sourcemaking.com/design_patterns
