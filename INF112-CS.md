@@ -1,3 +1,40 @@
+## Kommunikasjon
+Vellykket kommunikasjon er tilfellet når:
+- Meldingen betyr det samme for mottaker og avsender
+- Meldingen er nyttig for mottakeren
+
+### Kroppsspråk
+Eksempler hvordan kroppsspråk kan brukes til å forbedre kommunikasjon og samarbeid:
+
+- Utrykke avslappethet ved å senke skuldre, være blid og åpen for kommunikasjon
+- Øyekontakt (tillit), ansiktsmimikk
+- Ikke stå over noen andre, prøv å være på samme høydenivå, eksempelvis ved å sette seg ned
+- Ikke invader andres personlige område
+- Ikke vær bakoverlent med kryssede armer/ben (antyder negativitet)
+- Vær fremoverlent (antyder interesse)
+
+### Respekt
+- for andres tid
+- for andres oppmerksomhet
+- alle blir frustrerte over ting uten nytteverdi, vær kritisk til hvem som blir
+  inkludert
+- tilstrekkelig mengde informasjon: nok til å forstå, ikke mer enn nødvendig
+- alle er travle
+- for andres forståelse
+- for andres mangel på forståelse
+
+### Issue tracking
+- Viktig prosjektorganiseringsverktøy
+- Eksempler: Github Project board, Trello, Jira osv.
+- Kan også være fysisk: tavle med lapper
+- Formelt, brukes av både team og kunder/brukere
+- Inneholder: hvilke arbeidsoppgaver finnes?
+- Inneholder: Hva er status på arbeidsoppgaver?
+- Inneholder: Hvem jobber med hva?
+- Inneholder: Kommentarer på pågående oppgaver
+- Inneholder: Historie på kommunikasjon og valg som blir tatt på oppgaver
+
+
 ## Brukerhistorier
 Format: `Som <rolle> ønsker jeg <funksjonalitet> slik at <behov oppfylles>`
 
