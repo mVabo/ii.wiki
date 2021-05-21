@@ -134,3 +134,47 @@ I strukturelle mønstre er klasse- og objektkomposisjon er viktig, bruk av inter
 
 For mer informasjon om spesifikke prinsipper se linken:
 https://sourcemaking.com/design_patterns
+
+## Planlegging og MVP 
+
+### MVP 
+
+- Først introdusert av Eric Ries, Lean Startup 
+- Konsept som går ut på at utvikleren leverer en enkel versjon av produktet til kunden, slik at kunden kan teste og gi tilbakemelding til teamet. 
+- Bedre for kunden å teste produktet enn at kunden skal fortelle hvordan produktet skal være. 
+- Kan også skaffe inntjening tidligere 
+- Dette kan bidra til et bedre samarbeid, og et mer velutviklet produkt som kunden er fornøyd med. 
+- Skaffer viktig informasjon fra kunden s.a. utviklingen blir mer effektiv. 
+- Mest mulig læring for minst mulig jobb
+- Har nok features til:
+-validere det som skiller dette produktet fra andre
+-tiltrekke seg noen første brukere
+- prøve ut høy risikoelementer
+
+
+
+### Spørsmål fra tidligere eksamen (Om MVP) 
+1. Hva er hensikten?
+- Tilbakemelding fra kundene, er de fornøyd? Hva gjøres videre? Hva bør endres? 
+- Skaffe en større oversikt over hva som må gjøres videre og hva som skal endres. 
+- Levere best mulig produkt 
+- Skaffe en bedre forståelse av kundenes ønske. 
+- Teste nye idéer 
+2. Hvordan oppgaver bør prioriteres 
+- Hva må settes opp? (Fra slidsa)
+- Testmiljø og produksjonsmiljø 
+- Bygg/deploy- pipeline 
+- Avtaler om drift og støtte 
+3. Hva oppnår teamet?
+- Bedre samarbeid mellom kunde og utviklere
+- En mer fornøyd kunde
+- Hvis hele business caset ditt er bygget opp rundt en feature, få testet den så tidlig som mulig slik at du kan justere kurs (hva betyr dette?) 
+- Tilbakemelding fra kundene:
+- Hvordan bruker de systemet?
+- Finner de riktige funksjoner? 
+- Godt UI design?
+- Hva savner brukerne?
+- Hvor mange skal bruke systemet?
+
+
+
