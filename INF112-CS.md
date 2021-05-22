@@ -1,5 +1,4 @@
 # Innholdsfortegnelse
-<ul><li>- [x] </li></ul>
 ### 1. Kommunikasjon
 ### 2. Testing
 ### 3. Prosjektmetodikk
