@@ -82,7 +82,7 @@ Praktisk sett bruker man Interfaces i open-closed principle for å forhindre mod
 
 ## 3. Prosjektmetodikk 
 
-Tekst
+Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber med samme.
 
 ---
 
@@ -99,7 +99,68 @@ Versjonskontroll gjør at du sporer endringene du har gjort. Du får oversikt ov
 
 ---
 
-## Etikk og personvern
+## 5. Spesifisering og krav
+
+Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber med samme.
+
+---
+
+## 6. Planlegging / MVP
+
+### MVP 
+
+- Først introdusert av Eric Ries, Lean Startup 
+- Konsept som går ut på at utvikleren leverer en enkel versjon av produktet til kunden, slik at kunden kan teste og gi tilbakemelding til teamet. 
+- Bedre for kunden å teste produktet enn at kunden skal fortelle hvordan produktet skal være. 
+- Kan også skaffe inntjening tidligere 
+- Dette kan bidra til et bedre samarbeid, og et mer velutviklet produkt som kunden er fornøyd med. 
+- Skaffer viktig informasjon fra kunden s.a. utviklingen blir mer effektiv. 
+- Mest mulig læring for minst mulig jobb
+- Har nok features til:
+-validere det som skiller dette produktet fra andre
+-tiltrekke seg noen første brukere
+- prøve ut høy risikoelementer
+
+---
+
+## 7. Realisere et krav
+
+Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber med samme.
+
+--- 
+
+## 8. Refaktorering
+
+Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber med samme.
+
+--- 
+
+## 9. Logging
+
+Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber med samme.
+
+---
+
+## 10. Introduksjon til Design og UX
+
+Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber med samme.
+
+---
+
+## 11. Build/deploy/arkitektur
+
+Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber med samme.
+
+---
+
+## 12. Kodekvalitet/SRP
+
+Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber med samme.
+
+---
+
+## 13. Personvern/etikk
+
 ### Personvernforordningen
 Personvernforordningen er et lovverk som skal regulere hvordan personopplysninger behandles, og privatpersoners rettigheter til egne personopplysninger i møte med alle som ønsker å bruke deres data.
 
@@ -123,11 +184,10 @@ GDRP Regulerer:
 * Data skal ikke lagres lenger enn nødvendig, lagres og behandles sikkert
 * Personvern skal være standardinnstillingen (opt-in heller enn opt-out)
 
-## Møter
+---
 
-## Refaktorering
+## 14. Designmønstre
 
-## Designmønstre
 ### Stinkende/dårlig kode og SOLID:
 Kode begynner å lukte ganske fort, sannsyneligvis etter 2-3 linjer. Prinsipper som gjør at kode stinker:
 - Rigid (rigidity): Omfattende å endre koden
@@ -164,25 +224,22 @@ I strukturelle mønstre er klasse- og objektkomposisjon er viktig, bruk av inter
 For mer informasjon om spesifikke prinsipper se linken:
 https://sourcemaking.com/design_patterns
 
-## Planlegging og MVP 
+---
 
-### MVP 
+## 15. Lovverk, åndsverk og lisenser
 
-- Først introdusert av Eric Ries, Lean Startup 
-- Konsept som går ut på at utvikleren leverer en enkel versjon av produktet til kunden, slik at kunden kan teste og gi tilbakemelding til teamet. 
-- Bedre for kunden å teste produktet enn at kunden skal fortelle hvordan produktet skal være. 
-- Kan også skaffe inntjening tidligere 
-- Dette kan bidra til et bedre samarbeid, og et mer velutviklet produkt som kunden er fornøyd med. 
-- Skaffer viktig informasjon fra kunden s.a. utviklingen blir mer effektiv. 
-- Mest mulig læring for minst mulig jobb
-- Har nok features til:
--validere det som skiller dette produktet fra andre
--tiltrekke seg noen første brukere
-- prøve ut høy risikoelementer
+Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber med samme.
 
+---
 
+## 16. Sikkerhet og brukbarhet
 
-### Spørsmål fra tidligere eksamen (Om MVP) 
+Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber med samme.
+
+---
+
+## 17. Spørsmål og svar fra tidligere eksamener
+
 1. Hva er hensikten?
 - Tilbakemelding fra kundene, er de fornøyd? Hva gjøres videre? Hva bør endres? 
 - Skaffe en større oversikt over hva som må gjøres videre og hva som skal endres. 
@@ -207,18 +264,10 @@ https://sourcemaking.com/design_patterns
 
 ---
 
-## Ordbok
+## 18. Ordbok
+
 * MVP - Minimum Viable Product.
 * Kråkesølv - Oppgave med tilsynelatende verdi, som egentlig ikke er viktig.
 * Isfjell - Oppgave som er for stor og tar for lang tid.
 
-
-
-## Brukerhistorier
-Format: `Som <rolle> ønsker jeg <funksjonalitet> slik at <behov oppfylles>`
-
-## Akseptansekriterier
-Format: `Gitt at <betingelser> så skal <forventet resultat>`
-
-
-
+---
