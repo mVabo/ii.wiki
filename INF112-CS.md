@@ -1,22 +1,22 @@
 # Innholdsfortegnelse
 
-### Kommunikasjon
-### Testing
-### Prosjektmetodikk
-### Versjonskontroll
-### Spesifisering og krav
-### Planlegging / MVP
-### Realisere et krav, akseptansekriterier og Intro til UML
-### Refaktorering
-### Logging
-### Introduksjon til Design og UX
-### Build/deploy/arkitektur
-### Kodekvalitet/SRP
-### Personvern/etikk
-### Designmønstre
-### Lovverk, åndsverk og lisenser
-### Sikkerhet og brukbarhet
-### Spørsmål og svar fra tidligere eksamener
+### 1. Kommunikasjon
+### 2. Testing
+### 3. Prosjektmetodikk
+### 4. Versjonskontroll
+### 5. Spesifisering og krav
+### 6. Planlegging / MVP
+### 7. Realisere et krav, akseptansekriterier og Intro til UML
+### 8. Refaktorering
+### 9. Logging
+### 10. Introduksjon til Design og UX
+### 11. Build/deploy/arkitektur
+### 12. Kodekvalitet/SRP
+### 13. Personvern/etikk
+### 14. Designmønstre
+### 15. Lovverk, åndsverk og lisenser
+### 16. Sikkerhet og brukbarhet
+### 17. Spørsmål og svar fra tidligere eksamener
 
 
 
