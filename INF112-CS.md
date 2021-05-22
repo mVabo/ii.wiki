@@ -17,11 +17,11 @@
 ### 15. Lovverk, åndsverk og lisenser
 ### 16. Sikkerhet og brukbarhet
 ### 17. Spørsmål og svar fra tidligere eksamener
+### 18. Ordbok
 
+--- 
 
-
-
-## Kommunikasjon
+## 1. Kommunikasjon
 Vellykket kommunikasjon er tilfellet når:
 - Meldingen betyr det samme for mottaker og avsender
 - Meldingen er nyttig for mottakeren
@@ -57,19 +57,9 @@ Eksempler hvordan kroppsspråk kan brukes til å forbedre kommunikasjon og samar
 - Inneholder: Kommentarer på pågående oppgaver
 - Inneholder: Historie på kommunikasjon og valg som blir tatt på oppgaver
 
+---
 
-## Brukerhistorier
-Format: `Som <rolle> ønsker jeg <funksjonalitet> slik at <behov oppfylles>`
-
-## Akseptansekriterier
-Format: `Gitt at <betingelser> så skal <forventet resultat>`
-
-## Ordbok
-* MVP - Minimum Viable Product.
-* Kråkesølv - Oppgave med tilsynelatende verdi, som egentlig ikke er viktig.
-* Isfjell - Oppgave som er for stor og tar for lang tid.
-
-## Metoder og Prinsipp
+## 2. Testing
 ### TDD (Test Drevet Utvikling)
 Tester skrives først, før det finnes noe annen kode. Koden skrives for å få testene til å passere, og hver gang man får syntaksfeil (klasse som mangler etc.) kan man implementere det som mangler. Når koden kompilerer vil testen feile og man kan begynne å implementere forretningslogikken.
 
@@ -88,7 +78,16 @@ Open-Closed Principle handler om at koden skal være åpen for utvidelser og ste
 
 Praktisk sett bruker man Interfaces i open-closed principle for å forhindre modifikasjon av eksisterende kode selv om man legger til ny funksjonalitet.
 
-## Versjonskontroll
+--- 
+
+## 3. Prosjektmetodikk 
+
+Tekst
+
+---
+
+
+## 4. Versjonskontroll
 ### Working directory
 Working Directory er arbeidsområdet ditt lokalt på en disk der du har sjekket ut en gitt commit fra et repository. 
 
@@ -97,6 +96,8 @@ Staging area er der git får oversikt over alle endringene som er gjort og som s
 
 ### Fordeler med Versjonskontroll
 Versjonskontroll gjør at du sporer endringene du har gjort. Du får oversikt over hvilke endringer som er gjort, når, og av hvem. Du får backup hvis du har arbeidet på ulike enheter, du er garantert at det er samme versjon av koden så lenge alle har samme commit. Lettere å dele kode. Lettere å eksperimentere fordi du kan kaste endringene og gå tilbake til “forrige savegave” (forrige punkt der du vet at koden virker). Reduserer risiko ved å gjøre endringer og øker tryggheten når man utvikler (gitt ryddig commit-historikk og regelmessige commits).
+
+---
 
 ## Etikk og personvern
 ### Personvernforordningen
@@ -203,6 +204,21 @@ https://sourcemaking.com/design_patterns
 - Godt UI design?
 - Hva savner brukerne?
 - Hvor mange skal bruke systemet?
+
+---
+
+## Ordbok
+* MVP - Minimum Viable Product.
+* Kråkesølv - Oppgave med tilsynelatende verdi, som egentlig ikke er viktig.
+* Isfjell - Oppgave som er for stor og tar for lang tid.
+
+
+
+## Brukerhistorier
+Format: `Som <rolle> ønsker jeg <funksjonalitet> slik at <behov oppfylles>`
+
+## Akseptansekriterier
+Format: `Gitt at <betingelser> så skal <forventet resultat>`
 
 
 
