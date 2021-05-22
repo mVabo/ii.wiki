@@ -1,25 +1,29 @@
-# Innholdsfortegnelse
-### 1. Kommunikasjon
-### 2. Testing
-### 3. Prosjektmetodikk
-### 4. Versjonskontroll
-### 5. Spesifisering og krav
-### 6. Planlegging / MVP
-### 7. Realisere et krav, akseptansekriterier og Intro til UML
-### 8. Refaktorering
-### 9. Logging
-### 10. Introduksjon til Design og UX
-### 11. Build/deploy/arkitektur
-### 12. Kodekvalitet/SRP
-### 13. Personvern/etikk
-### 14. Designmønstre
-### 15. Lovverk, åndsverk og lisenser
-### 16. Sikkerhet og brukbarhet
-### 17. Spørsmål og svar fra tidligere eksamener
-### 18. Ordbok
+## Innholdsfortegnelse
 
---- 
+Nr.        | Tema                                                    | Fullført                 | Hvem?
+-----------|---------------------------------------------------------|--------------------------|-------
+[ 1](#k1)  | Kommunikasjon                                           | <ul><li>- [x] </li></ul> | Arild
+[ 2](#t2)  | Testing                                                 | <ul><li>- [x] </li></ul> |
+[ 3](#p3)  | Prosjektmetodikk                                        | <ul><li>- [ ] </li></ul> |
+[ 4](#v4)  | Versjonskontroll                                        | <ul><li>- [x] </li></ul> |
+[ 5](#s5)  | Spesifisering og krav                                   | <ul><li>- [ ] </li></ul> | Mathias
+[ 6](#p6)  | Planlegging/MVP                                         | <ul><li>- [ ] </li></ul> |
+[ 7](#r7)  | Realisere et krav, akseptansekriterier og Intro til UML | <ul><li>- [x] </li></ul> | Lars
+[ 8](#r8)  | Refaktorering                                           | <ul><li>- [x] </li></ul> | Mathias
+[ 9](#l9)  | Logging                                                 | <ul><li>- [ ] </li></ul> |
+[10](#i10) | Introduksjon til Design og UX                           | <ul><li>- [ ] </li></ul> |
+[11](#b11) | Build/deploy/arkitektur                                 | <ul><li>- [ ] </li></ul> | Mathias
+[12](#k12) | Kodekvalitet/SRP                                        | <ul><li>- [ ] </li></ul> |
+[13](#p13) | Personvern/etikk                                        | <ul><li>- [ ] </li></ul> |
+[14](#d14) | Designmønstre                                           | <ul><li>- [x] </li></ul> | Lars
+[15](#l15) | Lovverk, åndsverk og lisenser                           | <ul><li>- [ ] </li></ul> |
+[16](#s16) | Sikkerhet og brukbarhet                                 | <ul><li>- [ ] </li></ul> |
+[17](#s17) | Spørsmål og svar fra tidligere eksamener                | <ul><li>- [ ] </li></ul> |
+[18](#o18) | Ordbok                                                  | <ul><li>- [ ] </li></ul> |
 
+---
+
+<a name="k1"></a>
 ## 1. Kommunikasjon
 Vellykket kommunikasjon er tilfellet når:
 - Meldingen betyr det samme for mottaker og avsender
@@ -67,6 +71,7 @@ Eksempler hvordan kroppsspråk kan brukes til å forbedre kommunikasjon og samar
 
 ---
 
+<a name="t2"></a>
 ## 2. Testing
 ### TDD (Test Drevet Utvikling)
 Tester skrives først, før det finnes noe annen kode. Koden skrives for å få testene til å passere, og hver gang man får syntaksfeil (klasse som mangler etc.) kan man implementere det som mangler. Når koden kompilerer vil testen feile og man kan begynne å implementere forretningslogikken.
@@ -105,7 +110,7 @@ I tillegg finnes det tre lover for å skape fremdrift i TDD:
 
 **System-tester** tester helheten av systemet, i kontrast til integrasjonstester som tester koblingen mellom deler av systemet. Disse tester hele stacken - frontend, backend, forretningslogikk, persistance-layer osv.
 
-**Ytelsetester** utforsker grensene til ytelsen av et system. Disse genererer reelle (eller enda større) last på et kjørende system. Disse brukes ofte sammen med analyseverktøy for å sjekke hvordan ulike moduler oppfører seg. 
+**Ytelsetester** utforsker grensene til ytelsen av et system. Disse genererer reelle (eller enda større) last på et kjørende system. Disse brukes ofte sammen med analyseverktøy for å sjekke hvordan ulike moduler oppfører seg.
 
 **Regresjonstester**. En regresjon er at noe som har virket tidligere, slutter å virke i senere tid. Disse tester at all den eksisterende funksjonaliteten fortsatt virker etter du har lagt på ny funksjonalitet.
 
@@ -115,7 +120,7 @@ I tillegg finnes det tre lover for å skape fremdrift i TDD:
 
 **Sikkerhetstesting og penetrasjonstesting** tester programvaren for å se om systemet tilfredstiller sikkerhetskrav. Disse er gjerne en kombinasjon av manuelle og automatiske.
 
-**Hypotesetesting** brukes ofte for å teste matematiske funksjoner/komplekse scenario der du trenger tilfelidgheter/mye ulik input. 
+**Hypotesetesting** brukes ofte for å teste matematiske funksjoner/komplekse scenario der du trenger tilfelidgheter/mye ulik input.
 
 ## Hva gjør testing for oss?
 Tester er en form for dokumentasjon, den viser hvordan koden er ment til å brukes. De avslører også antagelser. Testkode er også kode, som krever samme type vedlikehold og omtanke som resten av prosjektet.
@@ -125,18 +130,19 @@ Open-Closed Principle handler om at koden skal være åpen for utvidelser og ste
 
 Praktisk sett bruker man Interfaces i open-closed principle for å forhindre modifikasjon av eksisterende kode selv om man legger til ny funksjonalitet.
 
---- 
+---
 
-## 3. Prosjektmetodikk 
+<a name="p3"></a>
+## 3. Prosjektmetodikk
 
 Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber med samme. Vetle.
 
 ---
 
-
+<a name="v4"></a>
 ## 4. Versjonskontroll
 ### Working directory
-Working Directory er arbeidsområdet ditt lokalt på en disk der du har sjekket ut en gitt commit fra et repository. 
+Working Directory er arbeidsområdet ditt lokalt på en disk der du har sjekket ut en gitt commit fra et repository.
 
 ### Staging area
 Staging area er der git får oversikt over alle endringene som er gjort og som skal legges til i git. Basert på disse endringene beregner git en hash som er summen av endringene som gjøres. Når du gjør git add <filer> blir endringene i filene tatt med fra working directory til staging area. Når du så gjør git commit vil alle endringene som er lagt til i staging area legges til i ditt lokale repository, hvor alle endringene du har gjort også er lagt til.
@@ -146,6 +152,7 @@ Versjonskontroll gjør at du sporer endringene du har gjort. Du får oversikt ov
 
 ---
 
+<a name="s5"></a>
 ## 5. Spesifisering og krav
 Mathias
 
@@ -153,16 +160,17 @@ Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber me
 
 ---
 
+<a name="p6"></a>
 ## 6. Planlegging / MVP
 
-### MVP 
+### MVP
 
-- Først introdusert av Eric Ries, Lean Startup 
-- Konsept som går ut på at utvikleren leverer en enkel versjon av produktet til kunden, slik at kunden kan teste og gi tilbakemelding til teamet. 
-- Bedre for kunden å teste produktet enn at kunden skal fortelle hvordan produktet skal være. 
-- Kan også skaffe inntjening tidligere 
-- Dette kan bidra til et bedre samarbeid, og et mer velutviklet produkt som kunden er fornøyd med. 
-- Skaffer viktig informasjon fra kunden s.a. utviklingen blir mer effektiv. 
+- Først introdusert av Eric Ries, Lean Startup
+- Konsept som går ut på at utvikleren leverer en enkel versjon av produktet til kunden, slik at kunden kan teste og gi tilbakemelding til teamet.
+- Bedre for kunden å teste produktet enn at kunden skal fortelle hvordan produktet skal være.
+- Kan også skaffe inntjening tidligere
+- Dette kan bidra til et bedre samarbeid, og et mer velutviklet produkt som kunden er fornøyd med.
+- Skaffer viktig informasjon fra kunden s.a. utviklingen blir mer effektiv.
 - Mest mulig læring for minst mulig jobb
 - Har nok features til:
 -validere det som skiller dette produktet fra andre
@@ -171,31 +179,36 @@ Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber me
 
 ---
 
+<a name="r7"></a>
 ## 7. Realisere et krav
 
 Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber med samme.
 
---- 
+---
 
+<a name="r8"></a>
 ## 8. Refaktorering
 Mathias
 
 Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber med samme.
 
---- 
+---
 
+<a name="l9"></a>
 ## 9. Logging
 
 Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber med samme.
 
 ---
 
+<a name="i10"></a>
 ## 10. Introduksjon til Design og UX
 
 Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber med samme.
 
 ---
 
+<a name="b11"></a>
 ## 11. Build/deploy/arkitektur
 Mathias
 
@@ -203,12 +216,14 @@ Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber me
 
 ---
 
+<a name="k12"></a>
 ## 12. Kodekvalitet/SRP
 
 Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber med samme.
 
 ---
 
+<a name="p13"></a>
 ## 13. Personvern/etikk
 
 ### Personvernforordningen
@@ -236,6 +251,7 @@ GDRP Regulerer:
 
 ---
 
+<a name="d14"></a>
 ## 14. Designmønstre
 
 ### Stinkende/dårlig kode og SOLID:
@@ -276,44 +292,48 @@ https://sourcemaking.com/design_patterns
 
 ---
 
+<a name="l15"></a>
 ## 15. Lovverk, åndsverk og lisenser
 
 Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber med samme.
 
 ---
 
+<a name="s16"></a>
 ## 16. Sikkerhet og brukbarhet
 
 Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber med samme.
 
 ---
 
+<a name="s17"></a>
 ## 17. Spørsmål og svar fra tidligere eksamener
 
 1. Hva er hensikten?
-- Tilbakemelding fra kundene, er de fornøyd? Hva gjøres videre? Hva bør endres? 
-- Skaffe en større oversikt over hva som må gjøres videre og hva som skal endres. 
-- Levere best mulig produkt 
-- Skaffe en bedre forståelse av kundenes ønske. 
-- Teste nye idéer 
-2. Hvordan oppgaver bør prioriteres 
+- Tilbakemelding fra kundene, er de fornøyd? Hva gjøres videre? Hva bør endres?
+- Skaffe en større oversikt over hva som må gjøres videre og hva som skal endres.
+- Levere best mulig produkt
+- Skaffe en bedre forståelse av kundenes ønske.
+- Teste nye idéer
+2. Hvordan oppgaver bør prioriteres
 - Hva må settes opp? (Fra slidsa)
-- Testmiljø og produksjonsmiljø 
-- Bygg/deploy- pipeline 
-- Avtaler om drift og støtte 
+- Testmiljø og produksjonsmiljø
+- Bygg/deploy- pipeline
+- Avtaler om drift og støtte
 3. Hva oppnår teamet?
 - Bedre samarbeid mellom kunde og utviklere
 - En mer fornøyd kunde
-- Hvis hele business caset ditt er bygget opp rundt en feature, få testet den så tidlig som mulig slik at du kan justere kurs (hva betyr dette?) 
+- Hvis hele business caset ditt er bygget opp rundt en feature, få testet den så tidlig som mulig slik at du kan justere kurs (hva betyr dette?)
 - Tilbakemelding fra kundene:
 - Hvordan bruker de systemet?
-- Finner de riktige funksjoner? 
+- Finner de riktige funksjoner?
 - Godt UI design?
 - Hva savner brukerne?
 - Hvor mange skal bruke systemet?
 
 ---
 
+<a name="o18"></a>
 ## 18. Ordbok
 
 * MVP - Minimum Viable Product.
