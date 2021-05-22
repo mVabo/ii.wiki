@@ -82,6 +82,45 @@ Det er viktig at kvaliteten på testene er høy slik at testene ikke hindrer nø
 
 TDD følger denne rekkefølgen: Red (tester feiler) -> Grønn (tester passerer) -> Refaktorering (Øke kodekvalitet, lesbarhet etc.)
 
+Tester skal følge denne formen: Arrange, act and assert.
+
+Det finnes tre lover i TDD:
+1. Det er ikke tillat å skrive mer på testen enn det som holder for at den skal feile. Compilation feil er også feil.
+2. Det er ikke tillat å skrive **NOE** produksjons-kode som ikke gjør at en test passerer.
+3. Det er ikke tillat å skrive **mer** produksjons-kode enn det som gjør at testen passerer.
+
+I tillegg finnes det tre lover for å skape fremdrift i TDD:
+1. Fake it: Returnér det som trengs. Det er bedre å ha noe som fungerer enn ingenting.
+2. Obvious implementation: Hvis du er sikker på hva som skal til for at testens skal passere, skriv det!
+3. Triangulation: Del opp problemet i mindre deler og løs disse.
+
+### Type tester
+
+**Enhetstester** tester spesifikke deler av systemet. De tester ofte funksjoner eller deler av funksjoner. De skal være raske ettersom de skal kjøres ofte.
+
+**Integrasjonstester** tester spesifikke deler av systemet og at disse interagerer på riktig måte. Disse tar ofte lengre tid, og kjøres ikke like ofte som enhetstester.
+
+**GUI-tester** tester elementer av GUI, enten manuelt eller automatisk. Disse kan teste at oppførselen er korrekt, feks at de rette elementene dukker opp når en knapp klikkes på.
+
+**Mock-tester** tester funksjoner som interagerer med moduler eller eksterne API-er (ofte databaser). Disse brukes ved behov for å kontrollere ytre faktorer. Disse kan redusere mengden integrasjonstester.
+
+**System-tester** tester helheten av systemet, i kontrast til integrasjonstester som tester koblingen mellom deler av systemet. Disse tester hele stacken - frontend, backend, forretningslogikk, persistance-layer osv.
+
+**Ytelsetester** utforsker grensene til ytelsen av et system. Disse genererer reelle (eller enda større) last på et kjørende system. Disse brukes ofte sammen med analyseverktøy for å sjekke hvordan ulike moduler oppfører seg. 
+
+**Regresjonstester**. En regresjon er at noe som har virket tidligere, slutter å virke i senere tid. Disse tester at all den eksisterende funksjonaliteten fortsatt virker etter du har lagt på ny funksjonalitet.
+
+**Akseptansetester** utføres ofte av en kunde med det formål å godkjenne eller underkjenne ny funksjonalitet, enten det er manuelt eller automatisk.
+
+**Utforskende tester** handler om å utforske programvare, gjøres manuelt. Feks klikke på rare og uventede steder i brukergrensesnittet. Gjøres som oftest på system- eller integrasjonsnivå.
+
+**Sikkerhetstesting og penetrasjonstesting** tester programvaren for å se om systemet tilfredstiller sikkerhetskrav. Disse er gjerne en kombinasjon av manuelle og automatiske.
+
+**Hypotesetesting** brukes ofte for å teste matematiske funksjoner/komplekse scenario der du trenger tilfelidgheter/mye ulik input. 
+
+## Hva gjør testing for oss?
+Tester er en form for dokumentasjon, den viser hvordan koden er ment til å brukes. De avslører også antagelser. Testkode er også kode, som krever samme type vedlikehold og omtanke som resten av prosjektet.
+
 ### Open-Closed Principle
 Open-Closed Principle handler om at koden skal være åpen for utvidelser og stengt for modifikasjon. Når koden får nye funksjonaliteter, skal man ikke måtte endre koden som allerede eksisterer. Ideelt sett skal man kunne legge til ny kode og alt som eksisterte skal fungere som før
 
