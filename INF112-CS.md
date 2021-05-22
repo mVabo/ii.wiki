@@ -57,6 +57,15 @@ Eksempler hvordan kroppsspråk kan brukes til å forbedre kommunikasjon og samar
 - Inneholder: Kommentarer på pågående oppgaver
 - Inneholder: Historie på kommunikasjon og valg som blir tatt på oppgaver
 
+### Par-programmering
+ - Lag et arbeidsmiljø som tilrettelegger for begge parter (like my plass etc)
+ - Interkasjoner som gjør samarbeidet lettere. (Hei hvordan har du det og lignende piss)
+ - Dette fører til regelmessig feedback.
+ - Vi har to roller: driver og navigator
+ - Driver er den som styrer tastur og mus, med andre ord den som koder
+ - Navigator er den som ser på koden, stiller kritiske spørsmål og ser på hvordan koden vil passe inn i det større bildet (prosjektet)
+ - Viktig å bytte roller ofte, slik at begge er likestilt og man oppnår flere perspektiv
+
 ---
 
 ## 2. Testing
