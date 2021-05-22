@@ -100,6 +100,7 @@ Versjonskontroll gjør at du sporer endringene du har gjort. Du får oversikt ov
 ---
 
 ## 5. Spesifisering og krav
+Mathias
 
 Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber med samme.
 
@@ -130,6 +131,7 @@ Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber me
 --- 
 
 ## 8. Refaktorering
+Mathias
 
 Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber med samme.
 
@@ -148,6 +150,7 @@ Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber me
 ---
 
 ## 11. Build/deploy/arkitektur
+Mathias
 
 Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber med samme.
 
