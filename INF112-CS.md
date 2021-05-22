@@ -1,3 +1,26 @@
+# Innholdsfortegnelse
+
+### Kommunikasjon
+### Testing
+### Prosjektmetodikk
+### Versjonskontroll
+### Spesifisering og krav
+### Planlegging / MVP
+### Realisere et krav, akseptansekriterier og Intro til UML
+### Refaktorering
+### Logging
+### Introduksjon til Design og UX
+### Build/deploy/arkitektur
+### Kodekvalitet/SRP
+### Personvern/etikk
+### Designmønstre
+### Lovverk, åndsverk og lisenser
+### Sikkerhet og brukbarhet
+### Spørsmål og svar fra tidligere eksamener
+
+
+
+
 ## Kommunikasjon
 Vellykket kommunikasjon er tilfellet når:
 - Meldingen betyr det samme for mottaker og avsender
