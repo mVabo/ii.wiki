@@ -82,7 +82,7 @@ Praktisk sett bruker man Interfaces i open-closed principle for å forhindre mod
 
 ## 3. Prosjektmetodikk 
 
-Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber med samme.
+Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber med samme. Vetle.
 
 ---
 
