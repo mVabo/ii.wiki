@@ -17,7 +17,7 @@ Nr.        | Tema                                                    | Fullført
 [13](#p13) | Personvern/etikk                                        | <ul><li>- [ ] </li></ul> |
 [14](#d14) | Designmønstre                                           | <ul><li>- [x] </li></ul> | Lars
 [15](#l15) | Lovverk, åndsverk og lisenser                           | <ul><li>- [ ] </li></ul> |
-[16](#s16) | Sikkerhet og brukbarhet                                 | <ul><li>- [ ] </li></ul> |
+[16](#s16) | Sikkerhet og brukbarhet                                 | <ul><li>- [x] </li></ul> | André 
 [17](#s17) | Spørsmål og svar fra tidligere eksamener                | <ul><li>- [ ] </li></ul> |
 [18](#o18) | Ordbok                                                  | <ul><li>- [ ] </li></ul> |
 
@@ -457,7 +457,88 @@ Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber me
 <a name="s16"></a>
 ## 16. Sikkerhet og brukbarhet
 
-Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber med samme.
+### Hva er sikkerhet?
+
+- Beskyttelse av verdier mot skade
+
+- Konfidensialitet
+- Integritet
+- Tilgjengelighet 
+
+### Identitet 
+- Hvem er du?
+  - Ikke alltid fysisk identitet
+  - Man kan ha mange identiteter
+- Hva har du lov til?
+  - Nå og i fremtiden
+  - Begrenset tilgang til systemet
+    - Bruker: Bruke Systemet
+    - Admin: Endre/ jobbe med systemet
+  - Har lov til å be om flere tilganger
+
+Autentisering: 
+- Prosess for å sjekke om personen (eller enhet) som ber om tilgang er riktig identitet. 
+  - Passord og brukernavn
+  - To-faktor autentisering (MFA: Multi Faktor Autentisering) 
+  - Biometrics
+    - Fingerprint
+    - Ansiktgjenkjenning
+
+**MFA** 
+- Multifaktor, bruk mer enn en type
+  - Ting du vet (kunnskap): Passord, pin, otp
+  - Ting du har (besittelse): Bankkort, nøkkel, minnepinne
+  - Ting du er (inherence): biologi: fingerprint, ansiktgjenkjenning
+  - Sted du er: Nettverk, GPS 
+
+
+Eksempel:
+- Uttak av minibank: Krever bankkort (besittelse) og pin-kode (kunnskap)
+
+**Out of band**
+(må finne litt mer om dette) 
+- Fysisk kontakt
+- Telenett
+- posten
+- andre nettverk 
+
+### Risikovurdering
+
+- En trussel som utnytter en sårbarhet fører til trusselscenario, det utløser risiko som skader verdi 
+
+Hvordan vurdere risiko:
+- Risikomatrise (Sannsynlighet og konsekvens)
+- Se slide 24/25 på forelesningen for illustrasjoner. 
+
+Hvilke verdier finnes?
+- Penger, informasjon, omdømme, fysiske verdier, mennesker etc 
+
+Hvilke trusler finnes?
+- Målrettet angrep, forretningsspionasje, hacking, utpressere
+
+**OWASP** 
+- Open source rammeverk 
+- [Top 10](https://www.cloudflare.com/learning/security/threats/owasp-top-10/)
+- Gir råd om sikkerhet 
+
+### Angrep 
+- Injections 
+  - XXS
+  - SQL Injections
+  - Inputs 
+
+### Hvordan unngå angrep?
+- Ikke eksponer mer data enn nødvendig 
+- Kjente feil er en meget vanlig angrepsfaktor
+- Feilmeldinger
+- Sårbarheter i databaser må sikres 
+
+### Security by obscurity 
+- Ha et system på passordene
+- Sekvensielle passord 
+- Hardkodede passord 
+- Data som er lagret på et obskurt sted (lite kjent, vanskelig å forstå, ubetydelig)
+
 
 ---
 
