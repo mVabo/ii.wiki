@@ -135,7 +135,67 @@ Praktisk sett bruker man Interfaces i open-closed principle for å forhindre mod
 <a name="p3"></a>
 ## 3. Prosjektmetodikk
 
-Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber med samme. Vetle.
+## Prosjektmetodikk
+
+It-bransjen er en umoden bransje (vi regner fra 60-tallet), dette har konsekvenser som at utviklingen går veldig fort og vi vet enda ikke hva som virkelig fungerer (prosjekt-metodikker). Prosjekt- og arbeidsmetodikk handler om hvordan folk skal samarbeide. 
+
+Et prosjekt har en livssyklus: Planlegging/utredning -> Implementasjon -> Forvaltning, som gjentar seg gjennom hele levetident il prosjektet. Et prosjekt er aldri helt ferdig (vedlikehold og forvaltning).
+
+Verden er i hurtig og konstant endring, derfor trenger vi smidige prosjekt-metodikker som tar høyde for disse endringene fortløpende. De alle fleste (om ikke alle) prosjektmetodikker idag følger til varierende grad "Agile manifesto".
+
+#### Agile Manifesto
+
+Agile manifesto handler om hvordan vi vil jobbe, og om hva som egentlig er viktig i et utviklingsprosjekt. Denne inneholder 4 punkter (eller regler) om hvordan utvikling bør foregå:
+
+1. Individuals and interactions over processes and tools
+En person i et prosjektteam er ikke en ressurs, denne personen har en unik kompetanser, bakgrunn, kontekst og synspunkter. Stor kostand involvert i å bytte ut et team-medlem. 
+
+2. Working software over comprehensive documentation. 
+Tidligere kunne software bli levert med enorme avhandlinger av dokumentasjon. Problemet er at dokumentasjonen lyver ofte, særlig hvis det er mye av det. Nå er vi mer kritisk til hva som skal inngå i dokumentasjonen, og vi skal ikke bruke mer tid på å skrive dokumentasjon enn kode. Hvis løsingen/koden krever dokumentasjon for å være brukbar, er det mest sannsynlig et symptom på et annet problem. 
+
+3. Customer collaboration over contract negotiation
+Best resultat ved hyppig dokumentasjon med kunden. Kontraktene burde heller si noe om hvordan samarbeiud skal foregå og rammene, men ikke hva som skal lages (i mer enn veldig overordnede former.)
+
+4. Responding to change over following a plan
+Vi vet at verden endrer seg, derfor kan vi ikke planlegge over lengre tid. Ved tett kontakt med kunden kan vi oppdage feil fortløpende og rette opp i eventuelle feil, eller endre planen. 
+
+## Prosjektmetodikker
+
+Prosjekt-metodikker er en samling av ulike teknikker for få prosjekter til å fungere bedre. De første metodikkene involverte strengere regler, med mange roller og aktiviteter, senere metodikker har mindre føringer. Nå er de aller fleste metodikker smidige og følger Agile Manifesto. Felles for disse er noen viktige punkter:
+
+ - Ikke planlegge altfor langt frem i tid.
+ - Lage de viktigste tingene først. Dette gir et brukbart system raskere, derav raskere feedback.
+ - Prøve å ikke gjøre for mye på en gang
+ - Alle i teamet skal være i samme båt
+ - Lære av det som allerede er gjort
+ - Jevnlig tilbakemelding!
+
+
+### Extreme Programming (XP)
+
+Extreme Programming eller XP regnes som en rigid arbeidsmetodikk og handler i stor grad om aktivitetene som skal til for å få et prosjekt til å bli vellykket. Dette er daglige aktiviteter som teammedlemmer utfører for å høyne kvaliteten på prosjektleveranser og arbeidsmiljøet. Noen av de vanligste er; testdrevet utvikling (TDD), parprogrammering, kodekvalitetsprinsipper, Continous Integration (CI), akseptansetester etc. Første aktivitet i XP er vanligvis en planleggingsfase hvor målet er å få ned historier (gjøremål) som er viktigst. Dette hovedsaklig for å få en oversikt over overordnede mål. Denne aktiviteten gjentas hver 2. til 3. måned (også kalt release). Så startes en **iterasjon** i XP, hvor oppgavene fra første fase brytes ned i mindre oppdager som skal ferdigstilles på 2-3 uker. Etterhvert kan man justere farten (hvor mange oppgaver i en iterasjon) etter hvor lang tid teamet bruker på hver oppgave. Sentralt i XP er feedback-loopen, på flere nivåer. 
+Vi får **umiddelbar** feedback fra parprogrammering eller TDD. 
+Vi får **daglig** feedback fra standup eller fordeling av hvem som jobber med hvem. 
+Vi får **ukentlig** feedback gjennom akseptansetester.
+Vi får feedback hver **2. til 3. uke** etter hver iterasjon og planning av neste iterasjon.
+Annet viktig punkt med XP er at ingen oppgaver skal inn i en påbegynt iterasjon. XP har vanligvis roller slik som programmerer, tester, coach osv. Coach er den som har oversikt på teamet og sørger for at alle klarer å levere så bra som mulig.
+
+### Scrum
+
+Scrum fokuserer mindre på aktiviteter (som pargrammering, TDD) og er derfor mindre rigid enn XP. Derimot har den et likt tidsperspektiv som XP, en iterasjon i XP kalles en sprint i Scrum. Denne sprinten varer vanligvis i 2-4 uker. Sprinten starter med en planlegging av hva som skal inngå i sprinten. Etter sprinten, utføres en retrospektiv hvor man ser tilbake på hva som funket/ikke funket. Det finnes ingen regler for hvordan team-medlemmer jobber sammen eller organiserer seg, det finnes derimot en begrensning på arbeidet i en sprint/iterasjon. Det er ikke lov å legge inn flere oppgaver enn det som kan løses i en sprint og det er ikke lov å legge inn nye oppgaver i en påbegynt sprint. Rollene i Scrum er vanligvis produkteier (utenfor team), scrum master, utvikler osv. Scrum master har ansvar for at prosjekt-metodikken følges og utføres riktig. 
+
+### Kanban
+
+Kanban er den minst rigide av disse prosjekt-metodikkene og den som setter minst begrensninger. I motsetning til XP og Scrum, har vi ingen iterasjon eller sprint, det handler om kontinuerlig flyt. Til enhver tid vil det være oppgaver i alle deler av prosjekttavlen og teamet avgjør når det er behov for å planlegge mer arbeid. På grunn av dette setter Kanban større krav til disiplin, men tillater samtidig endriger når det er nødvendig. Den enest reelle begrensningen i Knaban er antall oppgaver som kan utføres samtidig.Dette fordi kontekstbytte er kostbart! Antallet er noe teamet blir enige om. 
+
+Vi avslutter med noen viktige punkter om prosjekt-metodikker:
+1. Målet er rask feedback. Derfor vil vi begrense arbeidsmengene til enhver tid og så prioritere på nytt etter feedback.
+2. Vi må kunne nedre kurs ved behov. Lær av fortiden og feedback.
+3. Levere verdi kontinuerlig. Ved å levere hurtig, får kunden verdi raskt.
+
+Illustrasjon av Scrum vs Kanban
+
+![Scrum Vs Kanban](https://imgur.com/gallery/y3yJHy5)
 
 ---
 
