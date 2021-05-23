@@ -10,7 +10,7 @@ Nr.        | Tema                                                    | Fullført
 [ 6](#p6)  | Planlegging/MVP                                         | <ul><li>- [x] </li></ul> | André 
 [ 7](#r7)  | Realisere et krav, akseptansekriterier og Intro til UML | <ul><li>- [x] </li></ul> | Lars
 [ 8](#r8)  | Refaktorering                                           | <ul><li>- [x] </li></ul> | Mathias
-[ 9](#l9)  | Logging                                                 | <ul><li>- [ ] </li></ul> | Lars
+[ 9](#l9)  | Logging                                                 | <ul><li>- [x] </li></ul> | Lars
 [10](#i10) | Introduksjon til Design og UX                           | <ul><li>- [x] </li></ul> | André 
 [11](#b11) | Build/deploy/arkitektur                                 | <ul><li>- [ ] </li></ul> | Mathias
 [12](#k12) | Kodekvalitet/SRP                                        | <ul><li>- [ ] </li></ul> | Arild
@@ -303,7 +303,26 @@ Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber me
 <a name="l9"></a>
 ## 9. Logging
 
-Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber med samme.
+Logging er en lagret liste av hendelser sortert på tid. Den inneholder:
+- Tidspunkt
+- Hva
+- Hvem
+- Resultat
+
+Det er analyse av logger som avdekker innbrudd, som f.eks. det hos Equifax. Her ble informasjonen(også personlig identifiserende informasjon(PII)) til 150 millioner amerikanere og 15 millioner briter sendt på avveie. Logging er data for andre brukere enn primærbrukrne av et system. Dette kan være trafikkhistorikk, bruksmønstre eller overvåkning(oppdage at ting som ikke burde skjedd har skjedd). Logging har evnen til å hente ut informasjon for å svare på spørsmål vi ikke vet enda.
+
+SLF4J - Simple Logging Facade for Java er et standardisert grensesnitt for logging i Java.
+
+**Hva skal logges?**
+- Vesentlige hendelser. Kan være opprettelse av bruker, sletting av bruker, logget på, logget av
+- Uventede hendelser. Kan være exeptions, try/catch
+- Kontakt med verden utenfor
+
+**Hva skal ikke logges?**
+- Store binære datastrømmer
+- Informasjon dekket av GDPR
+- PCI-DSS - Payment Card Industry Data Security Standard
+- Personlig indentifiserbar informasjon
 
 ---
 
