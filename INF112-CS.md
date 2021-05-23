@@ -16,7 +16,7 @@ Nr.        | Tema                                                    | Fullført
 [12](#k12) | Kodekvalitet/SRP                                        | <ul><li>- [ ] </li></ul> | Arild
 [13](#p13) | Personvern/etikk                                        | <ul><li>- [ ] </li></ul> | Arild
 [14](#d14) | Designmønstre                                           | <ul><li>- [x] </li></ul> | Lars
-[15](#l15) | Lovverk, åndsverk og lisenser                           | <ul><li>- [ ] </li></ul> | Vetle
+[15](#l15) | Lovverk, åndsverk og lisenser                           | <ul><li>- [x] </li></ul> | Vetle
 [16](#s16) | Sikkerhet og brukbarhet                                 | <ul><li>- [x] </li></ul> | André 
 [17](#s17) | Spørsmål og svar fra tidligere eksamener                | <ul><li>- [ ] </li></ul> |
 [18](#o18) | Ordbok                                                  | <ul><li>- [ ] </li></ul> |
@@ -484,7 +484,7 @@ Retten er tidsbegrenset
 - Datamaskinprogrammer går under åndsverkloven
 
 ### To forutsetninger for beskyttelse
-1. A&ndsverket må være skapt av personer
+1. Åndsverket må være skapt av personer
 2. Verket må ha preg av noe (nytt og) originalt, og være uttrykk for en individuelt skapende åndsinnsats
 
 ### Hva vernes av opphavsretten?
