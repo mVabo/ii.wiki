@@ -3,9 +3,9 @@
 Nr.        | Tema                                                    | Fullført                 | Hvem?
 -----------|---------------------------------------------------------|--------------------------|-------
 [ 1](#k1)  | Kommunikasjon                                           | <ul><li>- [x] </li></ul> | Arild
-[ 2](#t2)  | Testing                                                 | <ul><li>- [x] </li></ul> | Vetle
+[ 2](#t2)  | Testing                                                 | <ul><li>- [x] </li></ul> | Vetle/Vabø
 [ 3](#p3)  | Prosjektmetodikk                                        | <ul><li>- [x] </li></ul> | Vetle
-[ 4](#v4)  | Versjonskontroll                                        | <ul><li>- [x] </li></ul> | Vetle/Vabø
+[ 4](#v4)  | Versjonskontroll                                        | <ul><li>- [x] </li></ul> | Vabø
 [ 5](#s5)  | Spesifisering og krav                                   | <ul><li>- [ ] </li></ul> | Mathias
 [ 6](#p6)  | Planlegging/MVP                                         | <ul><li>- [x] </li></ul> | André 
 [ 7](#r7)  | Realisere et krav, akseptansekriterier og Intro til UML | <ul><li>- [x] </li></ul> | Lars
@@ -16,7 +16,7 @@ Nr.        | Tema                                                    | Fullført
 [12](#k12) | Kodekvalitet/SRP                                        | <ul><li>- [ ] </li></ul> |
 [13](#p13) | Personvern/etikk                                        | <ul><li>- [ ] </li></ul> | Arild
 [14](#d14) | Designmønstre                                           | <ul><li>- [x] </li></ul> | Lars
-[15](#l15) | Lovverk, åndsverk og lisenser                           | <ul><li>- [ ] </li></ul> |
+[15](#l15) | Lovverk, åndsverk og lisenser                           | <ul><li>- [ ] </li></ul> | Vetle
 [16](#s16) | Sikkerhet og brukbarhet                                 | <ul><li>- [x] </li></ul> | André 
 [17](#s17) | Spørsmål og svar fra tidligere eksamener                | <ul><li>- [ ] </li></ul> |
 [18](#o18) | Ordbok                                                  | <ul><li>- [ ] </li></ul> |
