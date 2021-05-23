@@ -3,7 +3,7 @@
 Nr.        | Tema                                                    | Fullført                 | Hvem?
 -----------|---------------------------------------------------------|--------------------------|-------
 [ 1](#k1)  | Kommunikasjon                                           | <ul><li>- [x] </li></ul> | Arild
-[ 2](#t2)  | Testing                                                 | <ul><li>- [x] </li></ul> |
+[ 2](#t2)  | Testing                                                 | <ul><li>- [x] </li></ul> | Vetle
 [ 3](#p3)  | Prosjektmetodikk                                        | <ul><li>- [ ] </li></ul> | Vetle
 [ 4](#v4)  | Versjonskontroll                                        | <ul><li>- [x] </li></ul> |
 [ 5](#s5)  | Spesifisering og krav                                   | <ul><li>- [ ] </li></ul> | Mathias
