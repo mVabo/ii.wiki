@@ -195,7 +195,7 @@ Vi avslutter med noen viktige punkter om prosjekt-metodikker:
 
 Illustrasjon av Scrum vs Kanban
 
-![Scrum Vs Kanban](https://imgur.com/gallery/y3yJHy5)
+![Scrum Vs Kanban](https://i.imgur.com/P4iK28n.png)
 
 ---
 
