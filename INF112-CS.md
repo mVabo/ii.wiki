@@ -709,47 +709,75 @@ Et objekt pleier å abstrahere bort en ting, et konsept eller en samling.
 Det viktigste og kanskje det vanskeligste prinsippet man kan følge.
 Prøv å ikke overrask brukerene dine (andre utviklere) ved å bruke uvanlige konvensjoner eller personlige preferanser i koden. Hvis man retter seg mot en vanlig og lettforståelig fremgangsmåte mot et problem, i steden for en unødvendig kompleks løsning, vil brukeren bli mindre overrasket og forstå sammenhengen lettere.
 - Kommentarer
+
 Kommentarer i koden skal være overordnet og beskrive hva som er spesielt, og bør inneholde essensen av hva koden gjør, men mer viktig hva man bør passe på når man bruker koden.
 Kode som ikke trengs lenger (i et prosjekt hvor koden anses som ferdig produsert) bør ikke kommenteres ut, men fjernes. Dette er fordi gammel kode som tidligere har blitt brukt vil (ved bruk av versjonskontroll) være tilgjengelig i for eksempel git.
+
 - Keep It Simple Smart Person (KISS)
+
 Dette prinsippet er viktig fordi det er såpass ekstrem kompleksitet i datasystemer.
 Enklere er alltid bedre.
 Kompleksitet er killeren.
 Å redusere kompleksitet vil alltid hjelpe.
+
 - Navngivning
+
 Bruk beskrivende og entydige navn.
+
 Bruk navngivningen til å definere hva variabelen representerer.
+
 Man snakker om kode, så bruk navn man uttale.
+
 "ah32n_ll" er vanskelig å snakke om.
+
 authenticationHeader er ikke vanskelig å snakke om.
+
 Bruk navn man kan søke på.
+
 Vær varsom med å bruke navn som er deler av andre navn.
+
 Hjelp leseren til å forstå hva som skjer.
+
 sum() forteller hva du får.
+
 listUtility() forteller ingenting.
+
 Hvis det er mulig å forstå hva det handler om med en kort setning, bruk den.
+
 Vi forteller en historie med koden vår, la den være lettlest.
+
 Spør:
--- Hva gjør denne tingen?
--- Hva handler den om?
--- Hvilke effekter har den?
--- Utfører den noen spesielle ting?
--- Klasser: Hvilke konsepter pakker du inn her? En adresse?
--- Don't Repeat Yourself
+1. -- Hva gjør denne tingen?
+2. -- Hva handler den om?
+3. -- Hvilke effekter har den?
+4. -- Utfører den noen spesielle ting?
+5. -- Klasser: Hvilke konsepter pakker du inn her? En adresse?
+
+- Don't Repeat Yourself
+
 “A piece of knowledge should be found once in a code base”
+
 Bruk navngitte konstanter.
--- Lag en funksjon for samme funksjonalitet.
--- Hvis du har konfigurasjon - samle den på ett sted
+
+Lag en funksjon for samme funksjonalitet.
+
+Hvis du har konfigurasjon - samle den på ett sted
+
 Tommelfingerregel (Rule of Three):
--- Tredje gang du bruker det, trekk det ut til en egen ting
+Tredje gang du bruker det, trekk det ut til en egen ting
+
 - Reduce side effects
+
 En funksjon burde fortelle deg hva den gjør, spesielt hvis den inneholder side-effects.
 Kodekvaliteten øker umiddelbart ved reduksjon av unødvendige side-effects, ettersom det er såpass vanskelig å forklare innad i koden hva funksjonen egentlig gjør hvis den inneholder mye av det.
+
 Likevel vil prinsippet bli brutt ofte, ettersom man trenger å bruke side-effects ofte. Void brukes til gi beskjed om at det skjer en side-effect. Da bør den også forklares godt i kommentarer.
+
 - Single Responsibility Principle (SRP)
-"A class should only have a single reason to change"
-Hver bit av koden skal ha kun et ansvarsområde
-Videre forklart under SOLID prinsippet under Designmønstre.
+
+"A class should only have a single reason to change". 
+Hver bit av koden skal ha kun et ansvarsområde,
+videre forklart under SOLID prinsippet under Designmønstre.
 
 ---
 
