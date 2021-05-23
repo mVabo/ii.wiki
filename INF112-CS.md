@@ -181,8 +181,54 @@ Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber me
 
 <a name="r7"></a>
 ## 7. Realisere et krav
+### Fra brukerhistorie til implementasjon
+- Mer detaljering av problemet.
+- Gå i dybden på noen brukerhistorier og gjøre dem om til noe som det går an å jobbe med.
 
-Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber med samme.
+### Behaviour Driven Development (BDD)
+
+BDD er en agile utviklingsmetodikk som sentrerer seg rundt akseptansekriterier og bygger på Test Driven Development. Utviklingen er eksempeldrevet hvor vi finner avgrensninger og funksjonalitet i systemet ved hjelp av konkrete eksempler. Den oppfordrer til samarbeid mellom utviklere. BDD følger de samme prinsippene som TDD, men skiller seg ut i forhold til ønsket utfall/oppførsel av en enhet av programmet. Her er det forretningslogikken som sier hvilke kriterier den ønskede oppførselen skal være.
+
+### Outside-in Development
+
+Outside-in development skiller seg fra andre agile software development metoder i form av at fokuset ligger i å prioritere aksjonærene(shareholders). Teorien er at for å lage god software, må utviklerne ha en god forståelse av målene og motivasjonen til aksjonærene. Målet med metoden er å lage et forbruksvennlig produkt som møter eller overgår forventningene til klienten. Outside-in er ment til å supplere eksisterende software devlopment metoder.
+
+### UML: visualisering av struktur og flyt
+
+UML står for unified modelling language. Det er et visuelt språk for å vise flyt og relasjoner. Vanlige bruksområder der alle disse handler om oppførsel og modellering av oppførsel:
+- Flyt gjennom program
+- Oppgaverekkefølge
+- Interaksjonsdesign
+
+To eksempler på bruk av UML:
+- Relasjon mellom klasser/moduler ([klassediagram](#klasse))
+- Eksempler på objekter med verdier ([objektdiagram](#objekt))
+
+Mer informasjon her:
+- https://tallyfy.com/uml-diagram/
+- https://www.smartdraw.com/uml-diagram/
+
+<a name="klasse"></a>
+### Klassediagram
+
+- Inneholder klassenavn
+- Lister viktige variabler/egenskaper ved klassen
+- Lister viktige metoder
+- Som oftest vises ikke alt
+- Viser relasjon mellom to klasser vha linjer
+- Hva er en relasjon?
+- Annotasjoner på linjene definerer hvilken type relasjon to klasser har
+- Tegn opp: en til en, en til mange, arv, interface
+
+<a name="objekt"></a>
+### Objektdiagram
+
+- Representerer en tilstand på et gitt tidspunkt i applikasjonen
+- Viser klasser som er instansiert til konkrete objekter
+- Tegn inn hvilke verdier ulike felter i klassene har på det tidspunktet
+- Brukes ofte for å forklare endringer i tilstand på ulike tidspunkt
+- Viser relevante feltvariabler (de som er viktig for det man diskuterer)
+- Viser ikke metodesignaturer
 
 ---
 
