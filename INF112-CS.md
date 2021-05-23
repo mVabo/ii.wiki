@@ -472,7 +472,103 @@ https://sourcemaking.com/design_patterns
 <a name="l15"></a>
 ## 15. Lovverk, åndsverk og lisenser
 
-Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber med samme.
+## Lovverk, åndsverk og lisenser
+
+### Hva er opphavsrett?
+- "Eneretten som skaperen av et verk får til å fremstille eksemplarer, og gjøre det tilgjengelig for allmenheten.
+- Et verk er et uttrykk for original og individuell skapende åndsinnsats
+- En rett som oppstår i det verket er skapt.
+- Uten krav registrering
+Retten er tidsbegrenset
+- I Norge, reguleres dette av Åndverksloven
+- Datamaskinprogrammer går under åndsverkloven
+
+### To forutsetninger for beskyttelse
+1. A&ndsverket må være skapt av personer
+2. Verket må ha preg av noe (nytt og) originalt, og være uttrykk for en individuelt skapende åndsinnsats
+
+### Hva vernes av opphavsretten?
+- Gjelder ikke bare uttrykket i opprinnelig form, men også i "endret skikkelse, i oversettelse eller bearbeidelse."
+- Gjelder ikke generiske ideer, teknikker, metoder eller lignende som ligger bak
+- Fungerer i hovedssak som ettligningsvern
+- Gir innehaver av opphavsretten
+    - Rett til å avgjøre om og hvordan et verk skal kunne benyttes
+    - Rett til å avgjøre hvem som skulle få adgang til å utnytte verket
+    - Rett til å bestemme vilkår for bruk. f.eks om det skal betales
+
+### Fair use
+- "Fair use" er et prinsipp fra US-opphavsrett
+- Gir anledning til å bruke verket uten tillatelse fra den som har opphavsrett
+- Et begrep vi ikke har i Norge, men som likevel er dekket under åndverksloven
+- Sitatrett, kopiering for privat bruk, eller lån fra bibliotek er eksempler på dette
+
+### En kort historie om fri programvare og åpen kildekode
+
+#### 1950-60 årene
+- Hardware, OS og kompilatorer leveres stort sett sammen med kildekode.
+- Programmet gjøres tilgjengelig for andre under "public domain"
+- 1953 - A-2 releases som første eksempel av fri programvare. Alle kunder fikk kildekode, og ble oppfordret til å sende forbedringer tilbake til UNIVAC
+- IBM stormaskin ble solgt med kildekode inkludert
+SHARE og DECUS brukergrupper som fasiliterer deling av kildekode og programmer
+- 1959 SHARE OS blir released for IBM 704
+
+#### 1960-70 årene
+- 1969 (nice :) ) ARPANET
+- 60-70 årene begynner en programvareindustri å oppstå
+- Konkurranse mellom leverandører av programvare
+- AT&T dsitribuerer tidlige UNIX versjoner, gratis. (Fra 80-tallet og utover selges disse under kommersielle lisenser.)
+- 1974 - Programvare omfattes av copyright i USA for første gang
+- Flere og flere selskaper går over til å ikke distribuere kildekode.
+- 1978 TeX, releases av Donald Knuth som fri programvare
+
+#### Fri programvare - Én side av 80-tallet 
+- 1983 Apple Computer Inc, v. Franklin Computer Corp. for første gang i US rettsystem. OS kan beskyttes av copyright (dom i 1988)
+- 1983 RMS oppretter GNU prosjektet
+- 1985 Free Software Foundation (FSF)
+- 1989 GNU General Public License v1
+- Linux
+    - Første versjon releases i 1991
+    - Blir i 1992, re-lisensiert under GPL v2
+    - Siste brikken i Richard Stallmans GNU prosjekt er på plass
+
+### Open source
+
+- 1999 Gir Eric S. Raymond ut en bok "The Catheadral and the Bazaar" som omhandler to type open source modeller
+    - The Catheadral model: Kildekode alltid tilgjengelig for brukere ved release, men utvikles av en "lukket" gruppe (feks GNU, Emacs, GCC)
+    - The Bazaar model: "Linux-modellen", produktet utvikles offentlig kontinuerlig over Internet (den verdensomspennende interwebben)
+
+
+### Angrep på fri programvare
+
+Angrep på linux:
+- SCO proprietær UNIX leverandør saksøker IBM for brudd på opphavesrett
+- Taper saken i ulike instanser og går konkurs
+
+Angrep på FSF/GPL
+
+
+### FOSS lisenser
+
+Hva er fri programvare?
+
+Fri programvare referer til brukernes frihet ti å kjøre, kopiere, distribuere, studere, forandre på og forbedre programvaren/ Mer presist referer det til fire typer frihet, for brukerne av programvaren:
+
+0. Friheten til å kjøre programmet som du ønsker, uansett hensikt
+1. Friheten til å studere hvordan programmet virker, og tilpasse det til dinebehov
+2. Friheten til å redistribuere kopier så du kan hjelpe din neste
+3. Friheten til å forbedre programmet, og gi det ut med dine forbedringer til offentlig eie, slik at hele samfunnet kan få utbytte.
+
+
+### Copyleft
+
+"Copyleft is a general method for making a program (or other work) free, and requiring all modified and extended versions of the program ot be free as well"
+
+
+### Permissive lisenser
+
+Lisenser med færre restriksjoner på hvordan programvaren kan distribueres. Feks MIT License.
+
+"Do whatever you want, Use at your own risk, Acknowledge me"
 
 ---
 
