@@ -722,49 +722,36 @@ Kompleksitet er killeren.
 
 - Navngivning
 
-Bruk beskrivende og entydige navn.
+    - Bruk beskrivende og entydige navn.
+    - Bruk navngivningen til å definere hva variabelen representerer.
+    - Man snakker om kode, så bruk navn man uttale.
+    - "ah32n_ll" er vanskelig å snakke om.
+    - authenticationHeader er ikke vanskelig å snakke om.
+    - Bruk navn man kan søke på.
+    - Vær varsom med å bruke navn som er deler av andre navn.
+    - Hjelp leseren til å forstå hva som skjer.
+    - sum() forteller hva du får.
+    - listUtility() forteller ingenting.
+    - Hvis det er mulig å forstå hva det handler om med en kort setning, bruk den.
+    - Vi forteller en historie med koden vår, la den være lettlest.
 
-Bruk navngivningen til å definere hva variabelen representerer.
+    Spør:
+    1. Hva gjør denne tingen?
+    2. Hva handler den om?
+    3. Hvilke effekter har den?
+    4. Utfører den noen spesielle ting?
+    5. Klasser: Hvilke konsepter pakker du inn her? En adresse?
 
-Man snakker om kode, så bruk navn man uttale.
-
-"ah32n_ll" er vanskelig å snakke om.
-
-authenticationHeader er ikke vanskelig å snakke om.
-
-Bruk navn man kan søke på.
-
-Vær varsom med å bruke navn som er deler av andre navn.
-
-Hjelp leseren til å forstå hva som skjer.
-
-sum() forteller hva du får.
-
-listUtility() forteller ingenting.
-
-Hvis det er mulig å forstå hva det handler om med en kort setning, bruk den.
-
-Vi forteller en historie med koden vår, la den være lettlest.
-
-Spør:
-1. -- Hva gjør denne tingen?
-2. -- Hva handler den om?
-3. -- Hvilke effekter har den?
-4. -- Utfører den noen spesielle ting?
-5. -- Klasser: Hvilke konsepter pakker du inn her? En adresse?
 
 - Don't Repeat Yourself
 
-“A piece of knowledge should be found once in a code base”
+    - “A piece of knowledge should be found once in a code base”
+    - Bruk navngitte konstanter.
+    - Lag en funksjon for samme funksjonalitet.
+    - Hvis du har konfigurasjon - samle den på ett sted
+    - Tommelfingerregel (Rule of Three):
+    - Tredje gang du bruker det, trekk det ut til en egen ting
 
-Bruk navngitte konstanter.
-
-Lag en funksjon for samme funksjonalitet.
-
-Hvis du har konfigurasjon - samle den på ett sted
-
-Tommelfingerregel (Rule of Three):
-Tredje gang du bruker det, trekk det ut til en egen ting
 
 - Reduce side effects
 
@@ -775,7 +762,7 @@ Likevel vil prinsippet bli brutt ofte, ettersom man trenger å bruke side-effect
 
 - Single Responsibility Principle (SRP)
 
-"A class should only have a single reason to change". 
+"A class should only have a single reason to change".
 Hver bit av koden skal ha kun et ansvarsområde,
 videre forklart under SOLID prinsippet under Designmønstre.
 
