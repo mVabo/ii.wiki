@@ -7,11 +7,11 @@ Nr.        | Tema                                                    | Fullført
 [ 3](#p3)  | Prosjektmetodikk                                        | <ul><li>- [ ] </li></ul> | Vetle
 [ 4](#v4)  | Versjonskontroll                                        | <ul><li>- [x] </li></ul> |
 [ 5](#s5)  | Spesifisering og krav                                   | <ul><li>- [ ] </li></ul> | Mathias
-[ 6](#p6)  | Planlegging/MVP                                         | <ul><li>- [ ] </li></ul> |
+[ 6](#p6)  | Planlegging/MVP                                         | <ul><li>- [x] </li></ul> | André 
 [ 7](#r7)  | Realisere et krav, akseptansekriterier og Intro til UML | <ul><li>- [x] </li></ul> | Lars
 [ 8](#r8)  | Refaktorering                                           | <ul><li>- [x] </li></ul> | Mathias
 [ 9](#l9)  | Logging                                                 | <ul><li>- [ ] </li></ul> |
-[10](#i10) | Introduksjon til Design og UX                           | <ul><li>- [ ] </li></ul> |
+[10](#i10) | Introduksjon til Design og UX                           | <ul><li>- [x] </li></ul> | André 
 [11](#b11) | Build/deploy/arkitektur                                 | <ul><li>- [ ] </li></ul> | Mathias
 [12](#k12) | Kodekvalitet/SRP                                        | <ul><li>- [ ] </li></ul> |
 [13](#p13) | Personvern/etikk                                        | <ul><li>- [ ] </li></ul> |
@@ -309,6 +309,7 @@ Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber me
 <a name="s17"></a>
 ## 17. Spørsmål og svar fra tidligere eksamener
 
+Spørsmål om MVP 
 1. Hva er hensikten?
 - Tilbakemelding fra kundene, er de fornøyd? Hva gjøres videre? Hva bør endres?
 - Skaffe en større oversikt over hva som må gjøres videre og hva som skal endres.
