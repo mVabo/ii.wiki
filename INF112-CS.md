@@ -204,7 +204,56 @@ Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber me
 <a name="i10"></a>
 ## 10. Introduksjon til Design og UX
 
-Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber med samme.
+### UX (User Experience)
+
+- Handler om å skape best mulig brukeropplevelse
+- God brukeropplevelse: 
+    - Useable
+      - Må være designet til å være enkel å bruke og forstå
+    - Useful
+      - Må dekke alle behov og være brukbart for målgruppen
+    - Desirable
+      - Systemet bør være ønsket av brukeren, med bruk av bilder, identitet og merkevare
+    - Accesible 
+      - Tilrettelagt for brukere med spesielle behov (Bline, fargeblinde, høreselhemmede etc)
+    - Credible
+      - Brukerne må kunne stole på informasjonen i Systemet
+    - Valuable
+- Hva er viktig å legge vekt på?
+    - Prosess, design og brukervennlighet
+    - Skal ikke bare "se fint ut", må også fungere
+- UX pyramiden [Link](https://marvelapp.com/wp-content/uploads/2017/03/1-yg6d6inNRg4dJAWBuVcNFQ.png)
+    - Fokusere på det grunnleggende først
+    - Handler om å gjøre prioriteringer innenfor gitte rammer, Tid, kostnad er ofte slik rammer. 
+- Hva er viktig å huske på som UX designer?
+    - Logisk for deg som utvikler (designer) er ikke nødvendigvis logisk for andre
+    - Ikke anta hva bruker tenker og vil gjøre 
+      - Vis heller løsningen til andre og få feedback
+    - Viktig å huske på at UX kommer tidlig inn i utviklingsprosjektet
+- UX briller: Typisk yrkesskade som rammer de som jobber med brukeropplevelse og design
+
+
+### DX (Developer Experience)
+
+- De trenger også en god brukeropplevelse når de jobber med utvikling, testing eller andre deler
+- Hva definerer god DX?
+  - Automatisering
+    - Repetetive oppgaver
+  - Arkitektur
+    - Enkel vs kompleks oppsett og drifting
+  - Kultur og prosess
+    - Dekker behovet til utvikleren, samt at det skal være gøy å utvikle. 
+
+### UX og etikk 
+
+- Noen lager forvirrende design med vilje for å "forvirre brukeren"
+- Dark patterns: 
+  - Lage et system som endrer brukerens atferd 
+  - Typiske lurespørsmål, skjulte kostnader, villedning, 
+  - Eksempel:
+    - I 2010 ble Amazon [anklaget](https://nrkbeta.no/2021/01/14/forbrukerradet-anklager-amazon-for-a-manipulere-brukere/) av forbrukerrådet for å gjøre det mest mulig vanskelig for brukeren å avslutte abonnomentet. 
+    
+  
 
 ---
 
