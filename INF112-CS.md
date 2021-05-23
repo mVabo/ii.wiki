@@ -5,7 +5,7 @@ Nr.        | Tema                                                    | Fullført
 [ 1](#k1)  | Kommunikasjon                                           | <ul><li>- [x] </li></ul> | Arild
 [ 2](#t2)  | Testing                                                 | <ul><li>- [x] </li></ul> | Vetle
 [ 3](#p3)  | Prosjektmetodikk                                        | <ul><li>- [ ] </li></ul> | Vetle
-[ 4](#v4)  | Versjonskontroll                                        | <ul><li>- [x] </li></ul> |
+[ 4](#v4)  | Versjonskontroll                                        | <ul><li>- [x] </li></ul> | Vetle/Vabø
 [ 5](#s5)  | Spesifisering og krav                                   | <ul><li>- [ ] </li></ul> | Mathias
 [ 6](#p6)  | Planlegging/MVP                                         | <ul><li>- [x] </li></ul> | André 
 [ 7](#r7)  | Realisere et krav, akseptansekriterier og Intro til UML | <ul><li>- [x] </li></ul> | Lars
