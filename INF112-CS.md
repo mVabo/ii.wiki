@@ -696,12 +696,16 @@ Kode man skriver skal leses og forstås av mennesker. Mennesker er begrenset, og
 ### Hvordan kan man forbedre kodekvalitet?
 
 - Abstraksjon
+
 “The goal is to compartmentalize some functionality
 into a nice, easier to reason about thing (function).”
+
 Detaljer kan abstraheres bort for å forbedre lesbarhet som videre forbedrer kodekvalitet.
 Funksjoner abstraherer bort oppførsel, en prosedyre, en beregning eller lignende.
 Et objekt pleier å abstrahere bort en ting, et konsept eller en samling.
+
 - Principle of Least Astonishment (PLA)
+
 Det viktigste og kanskje det vanskeligste prinsippet man kan følge.
 Prøv å ikke overrask brukerene dine (andre utviklere) ved å bruke uvanlige konvensjoner eller personlige preferanser i koden. Hvis man retter seg mot en vanlig og lettforståelig fremgangsmåte mot et problem, i steden for en unødvendig kompleks løsning, vil brukeren bli mindre overrasket og forstå sammenhengen lettere.
 - Kommentarer
