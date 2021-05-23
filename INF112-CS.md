@@ -12,7 +12,7 @@ Nr.        | Tema                                                    | Fullført
 [ 8](#r8)  | Refaktorering                                           | <ul><li>- [x] </li></ul> | Mathias
 [ 9](#l9)  | Logging                                                 | <ul><li>- [x] </li></ul> | Lars
 [10](#i10) | Introduksjon til Design og UX                           | <ul><li>- [x] </li></ul> | André 
-[11](#b11) | Build/deploy/arkitektur                                 | <ul><li>- [ ] </li></ul> | Mathias
+[11](#b11) | Build/deploy/arkitektur                                 | <ul><li>- [x] </li></ul> | Mathias
 [12](#k12) | Kodekvalitet/SRP                                        | <ul><li>- [x] </li></ul> | Arild
 [13](#p13) | Personvern/etikk                                        | <ul><li>- [ ] </li></ul> | Arild
 [14](#d14) | Designmønstre                                           | <ul><li>- [x] </li></ul> | Lars
