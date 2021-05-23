@@ -13,7 +13,7 @@ Nr.        | Tema                                                    | Fullført
 [ 9](#l9)  | Logging                                                 | <ul><li>- [ ] </li></ul> | Lars
 [10](#i10) | Introduksjon til Design og UX                           | <ul><li>- [x] </li></ul> | André 
 [11](#b11) | Build/deploy/arkitektur                                 | <ul><li>- [ ] </li></ul> | Mathias
-[12](#k12) | Kodekvalitet/SRP                                        | <ul><li>- [ ] </li></ul> |
+[12](#k12) | Kodekvalitet/SRP                                        | <ul><li>- [ ] </li></ul> | Arild
 [13](#p13) | Personvern/etikk                                        | <ul><li>- [ ] </li></ul> | Arild
 [14](#d14) | Designmønstre                                           | <ul><li>- [x] </li></ul> | Lars
 [15](#l15) | Lovverk, åndsverk og lisenser                           | <ul><li>- [ ] </li></ul> | Vetle
@@ -374,7 +374,28 @@ Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber me
 <a name="k12"></a>
 ## 12. Kodekvalitet/SRP
 
-Må gjøres. Legg til ditt navn om du jobber med dette slik at vi ikke jobber med samme.
+### Hva er kodekvalitet?
+
+Kodekvalitet er forskjellige ting i forksjellige domener.
+Eksempler på domener:
+● Nettverk eller operativsystemer med C-programmering
+● High-performance computing
+● Hardware-spesifikasjoner (VHDL)
+● Applikasjonsutvikling (Java)
+Domener vil ha forskjellige krav, og kodekvalitet innenfor disse domenene vil derfor bety forskjellige ting. Det viktigste er at koden er lesbar for andre innenfor samme domene. Likevel vil en mer generell lesbarhet være et universelt krav, som vil gjelde på tvers av alle domener.
+
+Kode man skriver skal leses og forstås av mennesker. Mennesker er begrenset, og kan ikke holde mer enn 3-7 ting i hjernen samtidig. Verden endrer seg, og det gjør de fleste andre ting også. Derfor må man ta hensyn og ha et fremoverrettet tankesett med tanke på både funksjonalitet og utforming av kode.
+
+### Hvordan kan man forbedre kodekvalitet?
+
+- Abstraksjon
+- Principle of Least Astonishment (PLA)
+- Kommentarer
+- Keep It Simple Smart Person (KISS)
+- Navngivning
+- Don't Repeat Yourself
+- Reduce side effects
+- Single Responsibility Principle (SRP)
 
 ---
 
