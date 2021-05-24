@@ -754,12 +754,13 @@ Produksjonskode har andre krav en proof of concept kode. Produksjonskode varer o
 
 ### Hva er kodekvalitet?
 
-Kodekvalitet er forskjellige ting i forksjellige domener.
+Kodekvalitet betyrforskjellige ting i forksjellige domener.
 Eksempler på domener:
 - Nettverk eller operativsystemer med C-programmering
 - High-performance computing
 - Hardware-spesifikasjoner (VHDL)
 - Applikasjonsutvikling (Java)
+
 Domener vil ha forskjellige krav, og kodekvalitet innenfor disse domenene vil derfor bety forskjellige ting. Det viktigste er at koden er lesbar for andre innenfor samme domene. Likevel vil en mer generell lesbarhet være et universelt krav, som vil gjelde på tvers av alle domener.
 
 Kode man skriver skal leses og forstås av mennesker. Mennesker er begrenset, og kan ikke holde mer enn 3-7 ting i hjernen samtidig. Verden endrer seg, og det gjør de fleste andre ting også. Derfor må man ta hensyn og ha et fremoverrettet tankesett med tanke på både funksjonalitet og utforming av kode.
