@@ -1217,7 +1217,7 @@ Spørsmål om MVP
 ## 19. Mulige tema for eksamen
 
 - Tanker rundt lisensiering. Hva en type lisens vil ha å si for deg som skal videreutvikle et prosjekt.
-- GDRP (Siv: Hett eksamenstips!)
+- GDPR (Siv: Hett eksamenstips!)
 - Risikovurdering (Sikkerhet), men ikke veldig detaljert
 - Prosjekttavle: XP vs Scrum vs Kanban
 - Prosjektmetodikk knytte til eget prosjekt, drøft!
