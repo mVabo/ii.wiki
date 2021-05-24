@@ -29,6 +29,30 @@ Vellykket kommunikasjon er tilfellet når:
 - Meldingen betyr det samme for mottaker og avsender
 - Meldingen er nyttig for mottakeren
 
+### Kommunikasjonskanaler
+- Epost
+- Chat
+- Issue tracking
+- Ansikt til ansikt
+- Møter
+- Telefon/video
+- Tekst og figur
+- Både dokumentasjon og kode er tekst. Begge er kommunikasjonskanaler.
+
+### Forståelse og kontekst
+Eksempler på hvordan å etablere en forståelse, som videre kan brukes til å forbedre kommunikasjon og samarbeid:
+
+- Alle sliter med å forstå andre innimellom: Sett kontekst
+- Finn ut hva kommunikasjonen handler om
+- Finn ut hvilken relevant bakgrunn personen du kommuniserer med har
+- Finn ut hva du ønsker å oppnå med kommunikasjonen
+- Finn ut om mottaker har fått nok informasjon til å kunne ta stilling til det du ønsker å ta opp
+- Pass på å fortelle om antagelser når dere diskuterer
+- Vær åpen for diskusjon: åpen for å greie ut misforståelser basert på upresis ordbruk
+- Tips: bruk fraser som: "Jeg forstår det på følgende måte, korriger meg gjerne om jeg tar feil"
+- "Har jeg forstått det riktig at .. "
+- "Jeg oppfatter at .... , stemmer dette?"
+
 ### Kroppsspråk
 Eksempler hvordan kroppsspråk kan brukes til å forbedre kommunikasjon og samarbeid:
 
@@ -38,6 +62,7 @@ Eksempler hvordan kroppsspråk kan brukes til å forbedre kommunikasjon og samar
 - Ikke invader andres personlige område
 - Ikke vær bakoverlent med kryssede armer/ben (antyder negativitet)
 - Vær fremoverlent (antyder interesse)
+- Uavhengig av hvilken måte vi samarbeider på, må vi være trygge for å klare å være effektive
 
 ### Respekt
 - for andres tid
@@ -61,13 +86,34 @@ Eksempler hvordan kroppsspråk kan brukes til å forbedre kommunikasjon og samar
 - Inneholder: Historie på kommunikasjon og valg som blir tatt på oppgaver
 
 ### Par-programmering
- - Lag et arbeidsmiljø som tilrettelegger for begge parter (like my plass etc)
+ - Lag et arbeidsmiljø som tilrettelegger for begge parter (like my plass, to tastatur, to skjermer, etc)
  - Interkasjoner som gjør samarbeidet lettere. (Hei hvordan har du det og lignende piss)
  - Dette fører til regelmessig feedback.
  - Vi har to roller: driver og navigator
  - Driver er den som styrer tastur og mus, med andre ord den som koder
  - Navigator er den som ser på koden, stiller kritiske spørsmål og ser på hvordan koden vil passe inn i det større bildet (prosjektet)
  - Viktig å bytte roller ofte, slik at begge er likestilt og man oppnår flere perspektiv
+
+#### PROS
+- Bedre kunnskapsdeling: to stk har dyp forståelse av problemet
+- To hoder tenker bedre enn ett, særlig på komplekse problemer. Bare det å forklare løsningen din for andre gjør at du forstår den bedre selv.
+- Løser problemet fortere totalt sett, selv om det virker som om det går tregere i begynnelsen
+- Utforsker flere måter å løse problemer på
+- Færre feil
+
+#### CONS
+- Veldig ulike personligheter kan ha problemer med å jobbe sammen
+- Noen foretrekker å jobbe alene, er evt bare ikke vant til å jobbe sammen med andre
+- Slitsomt der og da (veldig intenst)
+- Ulike arbeidsmetoder (feks cowboy mot planleggeren)
+- Kan være lett å bli distrahert
+
+### Kommunikasjon rundt kode
+- Kode er ekstremt personlig, tanke oversatt direkte til tekst
+- Mange tar kritikk av kode som personlig kritikk
+- Hvis du reagerer på noe: hva kan være et alternativ? Vær løsningsorientert, ikke problemorientert
+- Partner er ikke tankelesere, forklar retningen du beveger deg i. Vær høflig, profesjonell, konstruktiv
+
 
 ---
 
