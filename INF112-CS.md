@@ -14,7 +14,7 @@ Nr.        | Tema                                                    | Fullført
 [10](#i10) | Introduksjon til Design og UX                           | <ul><li>- [x] </li></ul> | André 
 [11](#b11) | Build/deploy/arkitektur                                 | <ul><li>- [x] </li></ul> | Mathias
 [12](#k12) | Kodekvalitet/SRP                                        | <ul><li>- [x] </li></ul> | Arild
-[13](#p13) | Personvern/etikk                                        | <ul><li>- [ ] </li></ul> | Arild
+[13](#p13) | Personvern/etikk                                        | <ul><li>- [x] </li></ul> | Arild
 [14](#d14) | Designmønstre                                           | <ul><li>- [x] </li></ul> | Lars
 [15](#l15) | Lovverk, åndsverk og lisenser                           | <ul><li>- [x] </li></ul> | Vetle
 [16](#s16) | Sikkerhet og brukbarhet                                 | <ul><li>- [x] </li></ul> | André 
