@@ -136,8 +136,11 @@ Tester skal følge denne formen: Arrange, act and assert.
 
 Det finnes tre lover i TDD:
 1. Det er ikke tillat å skrive mer på testen enn det som holder for at den skal feile. Compilation feil er også feil.
+Engelsk: You are not allowed to write any more of a unit test that is sufficient to fail, and compilation failures are failures
 2. Det er ikke tillat å skrive **NOE** produksjons-kode som ikke gjør at en test passerer.
+Engelsk:  You are not allowed to write any production code unless it is to make a failing unit test pass
 3. Det er ikke tillat å skrive **mer** produksjons-kode enn det som gjør at testen passerer.
+Engelsk: You are not allowed to write any more production code that is sufficient to pass the one failing unit test
 
 I tillegg finnes det tre lover for å skape fremdrift i TDD:
 1. Fake it: Returnér det som trengs. Det er bedre å ha noe som fungerer enn ingenting.
