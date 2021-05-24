@@ -754,7 +754,7 @@ Produksjonskode har andre krav en proof of concept kode. Produksjonskode varer o
 
 ### Hva er kodekvalitet?
 
-Kodekvalitet betyrforskjellige ting i forksjellige domener.
+Kodekvalitet betyr forskjellige ting i forksjellige domener.
 Eksempler på domener:
 - Nettverk eller operativsystemer med C-programmering
 - High-performance computing
