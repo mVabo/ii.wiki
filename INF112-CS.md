@@ -803,6 +803,15 @@ appen krevde tilgang til fb-profil OG dine kontakter sine profiler. Facebook er 
 - Deling av siviltilstand
 - Deling av hvilke andre apper bruker har installert
 
+### Hvordan ivareta krav for personvern?
+- Standardinnstillinger skal være til fordel for burkeren
+- Bygg funksjonalitet slik at tjenesten virker både med og uten samtykke
+- Standard: uten samtykke, må da brukeren ta et aktivt valg om å være med
+- Opt-in for ekstra ting
+- Like lett å slette som å legge inn
+- Brukergrensesnitt som er enkle å forstå (hva har du sagt ja til, har du sagt ja)
+- Alltid tenke gjennom hvilke data som faktisk trengs
+
 ### Hvorfor er personvern og etikk så viktig?
 - Vi er mye lettere å påvirke enn vi tror
 - Psykologi, biologi, forskning på hvordan hjernen virker gjøres i større og større grad, for å manipulere brukere
