@@ -20,6 +20,7 @@ Nr.        | Tema                                                    | Fullført
 [16](#s16) | Sikkerhet og brukbarhet                                 | <ul><li>- [x] </li></ul> | André 
 [17](#s17) | Spørsmål og svar fra tidligere eksamener                | <ul><li>- [ ] </li></ul> |
 [18](#o18) | Ordbok                                                  | <ul><li>- [ ] </li></ul> |
+[19](#o19) | Mulige tema for eksamen                                 | <ul><li>- [x] </li></ul> | Vetle
 
 ---
 
@@ -1211,3 +1212,23 @@ Spørsmål om MVP
 
 
 ---
+
+<a name="o19"></a>
+## 19. Mulige tema for eksamen
+
+- Tanker rundt lisensiering. Hva en type lisens vil ha å si for deg som skal videreutvikle et prosjekt.
+- GDRP (Siv: Hett eksamenstips!)
+- Risikovurdering (Sikkerhet), men ikke veldig detaljert
+- Prosjekttavle: XP vs Scrum vs Kanban
+- Prosjektmetodikk knytte til eget prosjekt, drøft!
+- Trunk vs branch based
+- Fordeler / ulemper med versjonskontroll. (Denne er jeg noe mer usikker på)
+- Arkitektur: Nivåer av arkitektur, gjerne knyttet opp til eget prosjekt. Feks P2P vs Client-Server
+- Testing: Test først vs test etter (koden er skrevet)? Drøft
+- "Vurder denne testen". Kanskje lurt å se på form? Arrange, act and assert
+- Foreslå tester til produksjons-kode
+- Vurder kode (mulig refaktoreringsspørsmål)
+
+Generelt eksamenstips fra Siv:
+På grunn av åpen bok blir det mer evaluering av ulike aspekter ved eget prosjekt eller kode, ved hjelp av prinsipper fra faget!
+
