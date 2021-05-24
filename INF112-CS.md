@@ -347,6 +347,17 @@ Nøkkelpunkter angående akseptansekriterie
 -tiltrekke seg noen første brukere
 - prøve ut høy risikoelementer
 
+
+Viktig: 
+- MVP skal inneholde delene av prosjektet der det er høyest risiko (tekniske planet og funksjonalitetsmessig), prioriteres først. 
+    - Teknisk vanskelig å få til . '
+    - Virksomhetskritisk funksjonalitet. 
+- Inneholde funksjonalitet som er viktig for brukeren. 
+- Sikrer at hele stacken blir utprøvd: Persistering, kommunikasjon, forretningslogikk og brukergrensesnitt. 
+- Tester også at bygg- deploy fungerer. 
+
+
+
 ---
 
 <a name="r7"></a>
