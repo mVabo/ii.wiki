@@ -313,6 +313,16 @@ Nøkkelpunkter angående akseptansekriterie
 - Krav er ofte overordnede, men kan også være svært detaljerte. Andre skiller på krav, use cases og brukerhistorier
 - Krav kan være skumle fordi de ofte handler om HVA som skal lages
 
+### Forskjellen på funksjonelle og ikke-funksjonelle krav
+**Funksjonelle krav** er en preis beskrivelse av hva systemet skal gjøre ofte gitt på en input output form.
+
+**Ikke-funksjonelle krav** er en beskrivelse av begrensinger til et system, som ikke direkte omhandler hvilke oppgaver systemet skal utføre. Eksempler på dette kan være:
+
+- Responstid
+- Oppetid
+- Integrasjoner mot andre systemer
+- Hvilke platformer systemet er tilgjengelig for
+
 ### Roller
 - kalles også aktører
 - noen som skal bruke systemet
