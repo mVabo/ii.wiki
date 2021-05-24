@@ -861,7 +861,7 @@ videre forklart under SOLID prinsippet under Designmønstre.
 - mange firmaer prøver å lure seg unna
 
 ### Eksempler på kontroversielle brudd på regelverk og dårlig etikk
-- Facebook samler inn så mye data om brukere de kan, vært utydelig hva de samler inn, hvor ofte, og hva det brukes til
+- Facebook samler inn så mye data om brukere de kan, vært utydelig på hva de samler inn, hvor ofte, og hva det brukes til
 - FB sin forretningsmodell er personlig data. Koster ingenting for brukere å være med, da finnes det en annen kostnad
 - Hos FB har det vært et utydelig skille mellom hvilken informasjon som deles med andre parter, og lite oversikt over hvilken verdi denne informasjonen har
 - Cambridge Analytica laget i 2013? en app: thisismydigitallife. Denne appen betalte brukere for å ta en personlighetstest. Under 300 000 tok quizen, men CA fikk tilgang til over 50 millioner brukerprofiler
