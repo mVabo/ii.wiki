@@ -94,19 +94,19 @@ Eksempler hvordan kroppsspråk kan brukes til å forbedre kommunikasjon og samar
  - Navigator er den som ser på koden, stiller kritiske spørsmål og ser på hvordan koden vil passe inn i det større bildet (prosjektet)
  - Viktig å bytte roller ofte, slik at begge er likestilt og man oppnår flere perspektiv
 
-#### PROS
-- Bedre kunnskapsdeling: to stk har dyp forståelse av problemet
-- To hoder tenker bedre enn ett, særlig på komplekse problemer. Bare det å forklare løsningen din for andre gjør at du forstår den bedre selv.
-- Løser problemet fortere totalt sett, selv om det virker som om det går tregere i begynnelsen
-- Utforsker flere måter å løse problemer på
-- Færre feil
+    #### PROS
+    - Bedre kunnskapsdeling: to stk har dyp forståelse av problemet
+    - To hoder tenker bedre enn ett, særlig på komplekse problemer. Bare det å forklare løsningen din for andre gjør at du forstår den bedre selv.
+    - Løser problemet fortere totalt sett, selv om det virker som om det går tregere i begynnelsen
+    - Utforsker flere måter å løse problemer på
+    - Færre feil
 
-#### CONS
-- Veldig ulike personligheter kan ha problemer med å jobbe sammen
-- Noen foretrekker å jobbe alene, er evt bare ikke vant til å jobbe sammen med andre
-- Slitsomt der og da (veldig intenst)
-- Ulike arbeidsmetoder (feks cowboy mot planleggeren)
-- Kan være lett å bli distrahert
+    #### CONS
+    - Veldig ulike personligheter kan ha problemer med å jobbe sammen
+    - Noen foretrekker å jobbe alene, er evt bare ikke vant til å jobbe sammen med andre
+    - Slitsomt der og da (veldig intenst)
+    - Ulike arbeidsmetoder (feks cowboy mot planleggeren)
+    - Kan være lett å bli distrahert
 
 ### Kommunikasjon rundt kode
 - Kode er ekstremt personlig, tanke oversatt direkte til tekst
