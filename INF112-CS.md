@@ -1180,8 +1180,20 @@ Spørsmål om MVP
 <a name="o18"></a>
 ## 18. Ordbok
 
-* MVP - Minimum Viable Product.
-* Kråkesølv - Oppgave med tilsynelatende verdi, som egentlig ikke er viktig.
-* Isfjell - Oppgave som er for stor og tar for lang tid.
+
+* **MVP** - Minimum Viable Product.
+* **Krav** - Konkretisering av et behov som kunden har 
+* **Brukerhistorie** - Spesifisering av et krav, må være detaljer og forklare hvorfor det er viktig. Alle må forstå kravet Hvem har behovet? Hva er behovet? Hvorfor (nytteverdi)?
+* **Funksjonelle krav** - Hvilke behov som må gjøres
+* **Ikke funksjonelle krav** - Handler om hvordan oppgaver skal utføres (responstid, plattformkrav, integrasjoner, sikkerhet)
+* **Kråkesølv** - Oppgave med tilsynelatende verdi, som egentlig ikke er viktig.
+* **Isfjell** - Oppgave som er for stor og tar for lang tid.
+* **Konfidensialitet** - Du er den eneste med tilgang til informasjonen.
+* **Integritet** - Informasjon er det samme, endres ikke uten din tillattelse 
+* **Tilgjengelighet** - Informasjonen er der når du trenger den 
+* **Retrospektiv** - Lære av tidligere erfaringer
+* **Kommunikasjon** - Viktigste verktøy en utvikler har: Bedre samarbeid, bedre løsninger, kreativitet osv. Email, chat, issuetracking 
+* **Thrunk-Based-utvikling** - Alle jobber på samme kodebase, alle er oppdatert hele tiden.   
+
 
 ---
