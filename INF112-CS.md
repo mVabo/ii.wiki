@@ -771,6 +771,50 @@ videre forklart under SOLID prinsippet under Designmønstre.
 <a name="p13"></a>
 ## 13. Personvern/etikk
 
+### Hvorfor trengs regelverk for personvern?
+
+- i en ideell verden, intet behov
+- selv i en positiv verden: ulike grenser for hva som er OK
+- virkeligheten nå: mange tar nøyaktig det de kan få uten tanke på konsekvenser
+- stadig utvikling og mye debatt rundt lovverk rundt personvern
+- lovverk og juss tar LANG tid og er veldig tregt
+- lovverk som ikke er tilpasset digitalt samfunn
+- i tillegg: juridisk språk er vanskelig og utrolig detaljert
+- vanlige folk skjønner ikke det
+- folk har ikke hatt kontroll på egne data (ikke rart: mange aktører over lang tid)
+- lite klare rutiner for hvordan personvern skal opprettholdes
+- variasjoner fra land til land
+- mye vanskelig språk så folk ikke forstår hva de samtykker til
+- mange gjemmer vekk hva de egentlig gjør (feks facebook sine avtaler med andre som får dine data, cambridge analytica)
+- mange firmaer prøver å lure seg unna
+
+### Eksempler på kontroversielle brudd på regelverk og dårlig etikk
+- Facebook samler inn så mye data om brukere de kan, vært utydelig hva de samler inn, hvor ofte, og hva det brukes til
+- FB sin forretningsmodell er personlig data. Koster ingenting for brukere å være med, da finnes det en annen kostnad
+- Hos FB har det vært et utydelig skille mellom hvilken informasjon som deles med andre parter, og lite oversikt over hvilken verdi denne informasjonen har
+- Cambridge Analytica laget i 2013? en app: thisismydigitallife. Denne appen betalte brukere for å ta en personlighetstest. Under 300 000 tok quizen, men CA fikk tilgang til over 50 millioner brukerprofiler
+appen krevde tilgang til fb-profil OG dine kontakter sine profiler. Facebook er nemlig designet slik at man kan dele andre sin personlige informasjon. CA påsto de bare skulle bruke dataene for forskning, men hadde oppdrag fra politikere, feks trump sin presidentkampanje, og sannsynligvis også Brexit-politikere i 2016 (målet: påvirke velgere i USA, potensielt også i UK). Derfra fikk de nok informasjon til å lage profiler og forslag til hvilken type reklame som har størst sjans for å påvirke spesifikke brukere.
+- Er disse de eneste? Neppe. Lovverk kommer, men ligger langt etter teknologi-utviklingen
+- Reklame for politiske partier og kandidater er ikke det samme som vanlig reklame.
+- Fake news
+- Tildels kontinuerlig GPS-tracking av posisjon
+- Deling av religiøs tilhørighet
+- Deling av seksuelle preferanser
+- Deling av siviltilstand
+- Deling av hvilke andre apper bruker har installert
+
+### Hvorfor er personvern og etikk så viktig?
+- Vi er mye lettere å påvirke enn vi tror
+- Psykologi, biologi, forskning på hvordan hjernen virker gjøres i større og større grad, for å manipulere brukere
+- Hvis vi får noe, er det lettere å si ja til noe du ikke egentlig ønsker. Hvis du først har sagt ja til en ting, er det lettere å si ja til neste ting. Dette brukes for ALT det er verdt i markedsføring
+- Siden alle har hver sin mobil og hver sine apper som er personlig tilpasset, er reklame MYE tettere innpå oss nå, og det er mye kortere vei til å påvirke deg
+- Reklame treffer best hvis den er personlig tilpasset. Bedrifter ønsker å vite hvilken reklame som kan treffe, og hvem de skal sende den til
+- Da trenger de å vite mest mulig om deg --> Personopplysninger
+
+### Hva er personopplysninger?
+- Personopplysninger er enhver opplysning om en identifisert eller identifiserbar fysisk person (den registrerte: En fysisk person som direkte eller indirekte kan identifiseres, særlig ved hjelp av identifikator (som navn, id-nr. eller ett eller flere andre elementer))
+- Kan være navn, telefonnummer, venner, adresse, hva du kjøpte i butikken sist fredag, hvilken buss du tar til jobb osv.
+
 ### Personvernforordningen
 Personvernforordningen er et lovverk som skal regulere hvordan personopplysninger behandles, og privatpersoners rettigheter til egne personopplysninger i møte med alle som ønsker å bruke deres data.
 
@@ -783,6 +827,19 @@ Hensikten med Personvernforordningen er å sikre at personer skal ha kontroll p�
   like langt
 - California har nylig vedtatt en tilsvarende lovverk, California Consumer
   Privacy Act (CCPA)
+#### Krav
+- Rett til innsyn (om opplysninger behandles & hvilke opplysninger behandles, til hvilket formål, hvor lenge skal data lagres, hvem data evt deles med)
+- Rett til korrigering: du kan kreve korreksjoner i data, som må etterkommes og spres til alle som data deles med (innen rimelighetens grenser)
+- Rett til begrensning av behandling (du har innsigelser, behandling er ulovlig, behandlingsansvarlig trenger ikke opplysninger lenger)
+- Rett til utlevering av informasjon innen 1 mnd, må utleveres elektronisk dersom forespørsel kommer elektronisk
+- Rett til overføring (dataportabilitet), strukturert, maskinlesbart, alminnelig format
+- Rett til sletting
+- Personopplysninger skal kun oppbevares så lenge det er nødvendig
+- Personopplysninger skal kun brukes til sitt opprinnelige formål (det vil si at hvis du har samlet inn informasjon får du ikke lov å bruke informasjonen til noe annet enn det du først har bedt om lov til/informert om)
+- Løsninger vi lager skal ha innebygd personvern
+- Løsninger skal oppfylle krav til dokumentasjon
+- Alle som behandler personopplysninger kalles databehandlere og skal ha databehandleravtale. En databehandleravtale er en avtale som regulerer hensikt med behandling av informasjon, varighet, formål, rettigheter og plikter osv. Skal finnes i alle ledd som behandler informasjon (alle underleverandører)
+- Innhenting krever i hovedsak samtykke, hvor samtykke skal være spesifikt
 
 GDRP Regulerer:
 * Hva data kan brukes til (uten å hente inn samtykke)
@@ -793,6 +850,15 @@ GDRP Regulerer:
 * Samtykke skal bekreftes (personen skal vite at samtykke er gitt)
 * Data skal ikke lagres lenger enn nødvendig, lagres og behandles sikkert
 * Personvern skal være standardinnstillingen (opt-in heller enn opt-out)
+
+### Hva er hensikten med GDPR?
+- Flytte eierskap over data om deg selv fra andre til DEG. Videre gi deg som fysisk person rettigheter og muligheter for å kunne håndtere og kontrollere data om deg selv
+- Vite hvilken informasjon som samles inn, og hva den brukes til
+- Mulighet for data til å bli slettet
+- Mulighet til å korrigere data
+- Mulighet til å kontrollere hvem som får tilgang til informasjon
+- HVORFOR? Dine data er verdifulle. FB har bygget et helt imperie på dine personopplysninger
+- Generelt: er en tjeneste gratis, er du produktet
 
 ---
 
