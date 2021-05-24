@@ -725,7 +725,7 @@ Produksjonskode har andre krav en proof of concept kode. Produksjonskode varer o
 ---
 
 <a name="k12"></a>
-## 12. Kodekvalitet/SRP
+## 12. Kodekvalitet
 
 ### Hva er kodekvalitet?
 
