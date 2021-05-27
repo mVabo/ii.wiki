@@ -586,6 +586,8 @@ This is a special case of a beta reduction, it means skipping the middle man in 
 
 With these tools we can reduce any lambda expression, it just takes a bit of work. But why do lot work when https://lambdacalc.io/ do trick?
 
+&nbsp;
+
 ## Q&A From Previous Exams
 H2019
 
