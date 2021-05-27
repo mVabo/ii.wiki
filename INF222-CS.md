@@ -7,7 +7,7 @@
   - [Knowledge](#knowledge "Goto Knowledge")
   - [Skills](#skills "Goto Skills")
   - [General competence](#general-competence "Goto General Competence")
-  - [Q&A From Previous Exams](#Q&A From Previous Exams "Goto Q&A From Previous Exams")
+  - [Q&A From Previous Exams](#q&a)
 
 
 
@@ -586,8 +586,7 @@ This is a special case of a beta reduction, it means skipping the middle man in 
 
 With these tools we can reduce any lambda expression, it just takes a bit of work. But why do lot work when https://lambdacalc.io/ do trick?
 
-&nbsp;
-
+<a name="q&a"></a>
 ## Q&A From Previous Exams
 H2019
 
