@@ -7,6 +7,9 @@
   - [Knowledge](#knowledge "Goto Knowledge")
   - [Skills](#skills "Goto Skills")
   - [General competence](#general-competence "Goto General Competence")
+  - [Q&A From Previous Exams](#Q&A From Previous Exams "Goto Q&A From Previous Exams")
+
+
 
 - [Abstract Syntax](#abstract-syntax "Goto Abstract Syntax")
   - [About concrete and abstract syntax](#about-concrete-and-abstract-syntax "Goto About concrete and abstract syntax")
