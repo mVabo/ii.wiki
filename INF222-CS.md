@@ -582,3 +582,86 @@ This is the most important one, as it essentially means applying a function to a
 This is a special case of a beta reduction, it means skipping the middle man in a function application. In the expression `(\x -> f x) z`, if `x` does not appear as a free variable in `f`, then we can reduce  `(\x -> f x) z` to `f z`.
 
 With these tools we can reduce any lambda expression, it just takes a bit of work. But why do lot work when https://lambdacalc.io/ do trick?
+
+## Q&A From Previous Exams
+H2019
+
+### Explain in a few sentences the terms statically typed programming language and dynamically typed
+programming language.
+- A statically typed programming language determines the types of all expressions at compile
+time (before executing the program). It rejects programs that might contain type errors
+(perform an operation that is not defined).
+- A dynamically typed programming language does not determine expressions’ types prior
+to running the program. It stores type information with values, and checks that types are
+compatible at runtime, before every operation.
+
+### List three benefits of statically typed languages over dynamically typed languages.
+1. Static type checking catches many bugs before the program is allowed to run.
+2. Statically typed languages produce faster programs (usually), since there are no run-time
+type checks (or at least there are fewer than in dynamically typed languages).
+3. Type annotations serve as documentation, and aid in readability of code.
+4. Types help in refactoring code. For example, if one modifies a function’s signature, the type
+checker will flag all call sites that the change invalidates.
+5. Types enable useful language features, e.g. function overloading
+
+### Scoping
+Almost all programming languages have lexical scoping, whereas some early languages (notably LISP)
+had dynamic scoping. Explain these concepts with the example below. The example is in JavaScript,
+which has lexical scoping; speculate what the result of the code would be under dynamic scoping,
+and why
+
+https://i.imgur.com/eXlO00g.png
+
+- In lexical scoping variable names are bound to variable definitions based on the lexical structure of
+the program—the innermost preceding definition is used.
+- In dynamic scoping variable names are bound to variable definitions based on the execution path.
+The most recent definition encountered during the execution is used.
+- In the example, under lexical scoping the variable a in foo always refers to the global variable
+defined on the first line, and thus in the end b has value 1. Under dynamic scoping, when variable
+a in foo is encountered, in tracing back the execution to bar from which foo was called, we find a
+definition for a. Since this is the most recent definition of a, it is used. In the end b thus has value 2.'
+
+### What is an activation record (i.e., stack frame)? What kinds of data does it contain?
+- An activation record is the runtime representation of a function/procedure call. It is pushed on
+the stack when starting a procedure, and popped when returning from a procedure. It stores
+local variables, temporaries, function arguments, return values, return location, saved machine
+registers, dynamic link, possibly static link.
+
+### What are tail calls and tail call optimization?
+- When a function/procedure call is the last action that another procedure performs, then that
+call is a tail call. Tail calls can be implemented without adding a new stack frame on the stack; a
+compiler performs tail call optimization if it does not create a stack frame for tail calls.
+
+### What is automatic garbage collection?
+- Garbage are objects allocated from the heap that can no longer be accessed by a program.
+(Determining which objects are garbage is undecidable in general. The typical approximation
+that programming languages apply is that all objects that cannot be reached via root pointers are
+garbage. Root pointers are references/pointers that appear on the stack or on the global memory
+areas.)
+- Automatic garbage collection means that the run-time system of a programming language takes
+care of detecting garbage and releasing the memory it occupies.
+
+### What is a memory leak?
+- A memory leak is a defect in a program, such that the program leaves behind (more and more)
+objects that occupy memory, and that memory will not get released (neither manually nor
+automatically).
+
+### Describe how a memory leak can happen in a garbage collected language (such as Java).
+- If objects that a program will never use are still referenced by live objects (reachable from root
+pointers), they will never be collected. A program can thus accidentally hold on to garbage that
+the collector does not know is garbage. For example, static fields are in memory for as long
+as the class they are contained in is loaded. Anything reachable via a static field is thus not seen
+as garbage.
+
+### Describe how a memory leak can happen in a language that is not garbage collected (such as C
+or C++).
+- One simply does not deallocate. E.g., calling the function below will leave behind garbage.
+
+### Describe the basic idea of mark-and-sweep garbage collection.
+- The collector maintains a (linked) list of free memory areas on the heap; all new memory is
+allocated from this list. The collector performs a (typically depth-first) graph traversal starting
+from root pointers, and marks all reachable objects. It then sweeps through the heap in linear
+order, and moves all non-marked memory areas to the free list (and unmarks the marked areas).
+The collector may perform compacting during the sweeping phase. In this case it moves the live
+objects to occupy one consecutive block of memory on the heap, and adjusts all references to
+those objects accordingly.
