@@ -614,7 +614,7 @@ had dynamic scoping. Explain these concepts with the example below. The example 
 which has lexical scoping; speculate what the result of the code would be under dynamic scoping,
 and why
 
-[img]https://i.imgur.com/eXlO00g.png[/img]
+![bilde](https://i.imgur.com/eXlO00g.png)
 
 - In lexical scoping variable names are bound to variable definitions based on the lexical structure of
 the program—the innermost preceding definition is used.
