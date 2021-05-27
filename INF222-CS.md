@@ -614,7 +614,7 @@ had dynamic scoping. Explain these concepts with the example below. The example 
 which has lexical scoping; speculate what the result of the code would be under dynamic scoping,
 and why
 
-https://i.imgur.com/eXlO00g.png
+[img]https://i.imgur.com/eXlO00g.png[/img]
 
 - In lexical scoping variable names are bound to variable definitions based on the lexical structure of
 the program—the innermost preceding definition is used.
@@ -623,7 +623,7 @@ The most recent definition encountered during the execution is used.
 - In the example, under lexical scoping the variable a in foo always refers to the global variable
 defined on the first line, and thus in the end b has value 1. Under dynamic scoping, when variable
 a in foo is encountered, in tracing back the execution to bar from which foo was called, we find a
-definition for a. Since this is the most recent definition of a, it is used. In the end b thus has value 2.'
+definition for a. Since this is the most recent definition of a, it is used. In the end b thus has value 2.
 
 ### What is an activation record (i.e., stack frame)? What kinds of data does it contain?
 - An activation record is the runtime representation of a function/procedure call. It is pushed on
