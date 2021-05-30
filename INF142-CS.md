@@ -76,6 +76,7 @@ Ip er et 'beste innsats leveringssystem' og har ikke pålitelig datalevering
 * trans = L/R
 * R = transmission rate(bits/sek), L = number of bits 
 ### Total Nodal Delay
+* nodal = proc + queue + trans + prop
 
 # Koding
 
