@@ -2,11 +2,13 @@
 
 | Nr.           | Tema                 | Fullført                 |
 | ------------- | -------------------- | ------------------------ |
-| [ 1](#k1)     | Teori                | <ul><li>- [ ] </li></ul> |
+| [ 1](#k1)     | Teori                | <ul><li>- [x] </li></ul> |
 | [ 1.1](#k1.1) | - Switching          | <ul><li>- [ ] </li></ul> |
 | [ 1.2](#k1.2) | - Complement systems | <ul><li>- [ ] </li></ul> |
 | [ 1.3](#k1.3) | - Layers             | <ul><li>- [ ] </li></ul> |
 | [ 1.4](#k1.4) | - Protokoller        | <ul><li>- [ ] </li></ul> |
+| [ 2](#k2)     | - Koding             | <ul><li>- [ ] </li></ul> |
+| [ 3](#k3)     | - Utregninger        | <ul><li>- [ ] </li></ul> |
 
 <a name="k1"></a>
 
@@ -120,6 +122,8 @@ TCP er en transport protokoll som er brukt over IP for å garantere pålitelig t
 
 UDP er en 'lightweight' data transport protokoll som brukes over IP. UDP Tilbyr en mekanisme som legger merke til korrupt data i packets, men den forsøker ikke å fikse andre problemer som packeten kommer over som f.eks. tap eller ut-av-rekkefølge packets. Det er grunnen til at UDP er kjent som Unreliable Data Protocol
 
+<a name="k2"></a>
+
 # Koding
 
 ## Server/Client
@@ -139,6 +143,8 @@ from socket import create_connection
 
 sock = create_connection(('localhost', 5550))
 ```
+
+<a name="k3"></a>
 
 # Utregninger
 
