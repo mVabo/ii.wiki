@@ -7,8 +7,8 @@
 | [ 1.2](#k1.2) | - Complement systems | <ul><li>- [ ] </li></ul> |
 | [ 1.3](#k1.3) | - Layers             | <ul><li>- [ ] </li></ul> |
 | [ 1.4](#k1.4) | - Protokoller        | <ul><li>- [ ] </li></ul> |
-| [ 2](#k2)     | - Koding             | <ul><li>- [ ] </li></ul> |
-| [ 3](#k3)     | - Utregninger        | <ul><li>- [ ] </li></ul> |
+| [ 2](#k2)     | Koding               | <ul><li>- [ ] </li></ul> |
+| [ 3](#k3)     | Utregninger          | <ul><li>- [ ] </li></ul> |
 
 <a name="k1"></a>
 
