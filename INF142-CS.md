@@ -10,6 +10,8 @@
 
 ### End to End Delay
 
+### Transition Delay
+
 # Koding
 
 # Utregninger
