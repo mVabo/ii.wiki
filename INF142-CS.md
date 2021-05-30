@@ -1,6 +1,59 @@
 # Index
 
 # Teori
+
+## Forbindelser
+
+### TCP
+
+- Fordindelses orientert
+
+### UDP
+
+## Layers
+
+### Application Layer
+
+Application laget inneholder nettverksapplikasjonene
+
+Applikasjonslaget inneholder protokollene:
+
+- HTTP
+- SMTP
+- DNS
+
+### Transport Layer
+
+Transport laget transporterer applikasjon-lag meldinger mellom applikasjons-endepunkter
+
+Transport laget inneholder protokollene:
+
+- TCP
+- UDP
+
+### Network Layer
+
+Network layeret flytter nettverks-lag pakker fra Host A til Host B.
+
+Network Layer inneholder protokollene:
+
+- IP
+- Routing protokoller
+
+### Link Layer
+
+Link laget flytter pakker gjennom linker, altså node til node.
+
+### Physical Layer
+
+Physical laget flytter enkelte "bits" fra node til node
+
+## Protokoller
+
+### IP
+
+Ip er et 'beste innsats leveringssystem' og har ikke pålitelig datalevering
+
 ## Delay
 ### Processing Delay
 * Tiden som kreves for å undersøke pakkens "header", hvor man skal vidresende pakket etc.
