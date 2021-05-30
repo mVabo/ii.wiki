@@ -1,4 +1,5 @@
 # Teori
 
+# Koding
 
 # Utregninger
