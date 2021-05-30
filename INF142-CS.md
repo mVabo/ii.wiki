@@ -8,7 +8,7 @@
 
 ### Queuing Delay
 * Tiden som pakken bruker i køen
-* Mikrosekunder til milliseknuder
+* Mikrosekunder til millisekunder
 * Funksjon av pågangen
 
 ### Propagation Delay
