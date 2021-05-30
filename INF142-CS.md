@@ -3,4 +3,3 @@
 # Koding
 
 # Utregninger
-mathias er teit
