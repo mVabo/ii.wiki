@@ -1,6 +1,18 @@
 # Index
 
+| Nr.           | Tema                 | Fullført                |
+| ------------- | -------------------- | ----------------------- |
+| [ 1](#k1)     | Teori                | <ul><li>- [] </li></ul> |
+| [ 1.1](#k1.1) | - Switching          | <ul><li>- [] </li></ul> |
+| [ 1.2](#k1.2) | - Complement systems | <ul><li>- [] </li></ul> |
+| [ 1.3](#k1.3) | - Layers             | <ul><li>- [] </li></ul> |
+| [ 1.4](#k1.4) | - Protokoller        | <ul><li>- [] </li></ul> |
+
+<a name="k1"></a>
+
 # Teori
+
+<a name="k1.1"></a>
 
 ## Switching
 
@@ -38,13 +50,19 @@ Ulemper:
 - Dedikerte kanaler for circuit switching er utilgjengelig for andre å bruke
 - Koster mer å ha dedikerte kanaler som kun kan brukes av en
 
+<a name="k1.2"></a>
+
 ## Complement systems
 
 ### Ones' complement system
 
 An N-bit ones' complement system can represent integers in the range -(2^(N-1) - 1) to 2^(N-1) - 1
 
+<a name="k1.3"></a>
+
 ## Layers
+
+Vi er nødt til å gi den mest basice informasjonen som trengs av TCP/IP i et standard format som nettverket kan forstå. Dette formatet et gitt av nettverkets fem-lags software model
 
 ### Application Layer
 
@@ -81,6 +99,8 @@ Link laget flytter pakker gjennom linker, altså node til node.
 ### Physical Layer
 
 Physical laget flytter enkelte "bits" fra node til node
+
+<a name="k1.4"></a>
 
 ## Protokoller
 
@@ -121,7 +141,9 @@ sock = create_connection(('localhost', 5550))
 ```
 
 # Utregninger
+
 ## N-bit ones complement system
-* An N-bit ones' complement system can only represent integers in the range -k to k, where k is computed using N. 
-* Formelen er (2^N-1)-1
-* Antall tall som kan representeres med N bit er 2^N
+
+- An N-bit ones' complement system can only represent integers in the range -k to k, where k is computed using N.
+- Formelen er (2^N-1)-1
+- Antall tall som kan representeres med N bit er 2^N
