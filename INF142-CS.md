@@ -109,3 +109,6 @@ sock = create_connection(('localhost', 5550))
 
 # Utregninger
 ## N-bit ones complement system
+* An N-bit ones' complement system can only represent integers in the range -k to k, where k is computed using N. 
+* Formelen er (2^N-1)-1
+* Antall tall som kan representeres med N bit er 2^N
