@@ -1,12 +1,12 @@
 # Index
 
-| Nr.           | Tema                 | Fullført                |
-| ------------- | -------------------- | ----------------------- |
-| [ 1](#k1)     | Teori                | <ul><li>- [] </li></ul> |
-| [ 1.1](#k1.1) | - Switching          | <ul><li>- [] </li></ul> |
-| [ 1.2](#k1.2) | - Complement systems | <ul><li>- [] </li></ul> |
-| [ 1.3](#k1.3) | - Layers             | <ul><li>- [] </li></ul> |
-| [ 1.4](#k1.4) | - Protokoller        | <ul><li>- [] </li></ul> |
+| Nr.           | Tema                 | Fullført                 |
+| ------------- | -------------------- | ------------------------ |
+| [ 1](#k1)     | Teori                | <ul><li>- [ ] </li></ul> |
+| [ 1.1](#k1.1) | - Switching          | <ul><li>- [ ] </li></ul> |
+| [ 1.2](#k1.2) | - Complement systems | <ul><li>- [ ] </li></ul> |
+| [ 1.3](#k1.3) | - Layers             | <ul><li>- [ ] </li></ul> |
+| [ 1.4](#k1.4) | - Protokoller        | <ul><li>- [ ] </li></ul> |
 
 <a name="k1"></a>
 
