@@ -13,7 +13,7 @@
 
 ### Propagation Delay
 * Tiden det tar for en bit å propegate gjennom linken
-* Avhenger av avstanden mellom rutere og "prpagation" fart til linken [2*10^8m/sec, 3*10^8m/sec]
+* Avhenger av avstanden mellom rutere og "propagation" fart til linken [2*10^8m/sec, 3*10^8m/sec]
 * prop = d/s 
 * d = distance, s = propagation speed 
 
