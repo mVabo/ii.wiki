@@ -99,3 +99,4 @@ sock = create_connection(('localhost', 5550))
 ```
 
 # Utregninger
+### N-bit ones complement system
